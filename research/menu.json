@@ -1,0 +1,4476 @@
+{
+ "meta": {
+  "collected": "2026-12-22",
+  "language": "ru",
+  "rule": "null = неизвестно; color_hex_estimate — оценка автора по фото; остальные поля из источников",
+  "sources": {
+   "taplist": {
+    "title": "Таплист GUSI в Академе, 2beer4.me",
+    "url": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+    "date": "краны 2026-12-22; банки 2026-12-07; б/а 2026-09-21; фруктовое 2026-09-17; сидры 2026-04-28"
+   },
+   "bar_menu": {
+    "title": "Барная и пивная карта на сайте ресторана (картинки)",
+    "url": "https://menu.gusi.rest/gusi-v-academe",
+    "date": "2026-09 (имя файла), загружено 2026-10-02"
+   },
+   "kitchen_menu": {
+    "title": "Печатное меню кухни (картинки) на сайте ресторана",
+    "url": "https://menu.gusi.rest/gusi-v-academe",
+    "date": "2026-10 (указано на листе)"
+   },
+   "site_menu": {
+    "title": "Текстовое меню кухни на сайте ресторана",
+    "url": "https://menu.gusi.rest/gusi-v-academe",
+    "date": "страница изменена 2026-11-25, прочитана 2026-12-22"
+   },
+   "lunch_menu": {
+    "title": "Бизнес-ланч (картинка) на сайте ресторана",
+    "url": "https://menu.gusi.rest/gusi-v-academe",
+    "date": "2026-11 (имя файла)"
+   },
+   "yandex": {
+    "title": "Яндекс Карты, меню от владельца, фото, отзывы",
+    "url": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/",
+    "date": "меню обновлено 2026-12-02, прочитано 2026-12-22"
+   },
+   "2gis": {
+    "title": "2ГИС",
+    "url": "https://2gis.ru/novosibirsk/firm/70000001019070269",
+    "date": "прочитано 2026-12-22"
+   },
+   "untappd": {
+    "title": "Untappd: страница бара и страницы сортов",
+    "url": "https://untappd.com/v/gusi-v-akademe/3284886",
+    "date": "отметки до 2026-12-21"
+   },
+   "brewery": {
+    "title": "Сайт пивоварни",
+    "url": "https://beergusi.ru/",
+    "date": "без даты, прочитан 2026-12-22"
+   },
+   "site": {
+    "title": "Сайт ресторана",
+    "url": "https://gusi.rest/gusivacademe",
+    "date": "прочитан 2026-12-22"
+   },
+   "loyalty": {
+    "title": "Программа лояльности",
+    "url": "https://gusi.rest/loyaltysite",
+    "date": "прочитана 2026-12-22"
+   },
+   "fest": {
+    "title": "Craft Magic Night 2027",
+    "url": "https://fest.gusi.rest",
+    "date": "прочитан 2026-12-22"
+   },
+   "ngs2024": {
+    "title": "НГС, история пивоварни",
+    "url": "https://ngs.ru/text/business/2024/09/14/74080376/",
+    "date": "2024-09-14"
+   },
+   "ngs2015": {
+    "title": "НГС, обзор ресторана",
+    "url": "https://ngs.ru/more/2214183",
+    "date": "2015-07-26"
+   }
+  }
+ },
+ "venue": {
+  "name": "GUSI в Академе (ресторан-пивоварня «Гуси»)",
+  "address": "Новосибирск, ул. Николаева, 12/2, 1 этаж, башни Технопарка (Академпарк)",
+  "coords": [
+   54.85785,
+   83.112176
+  ],
+  "hours": "вс–чт 12:00–24:00, пт–сб 12:00–02:00",
+  "phone": "+7 983 510-16-03",
+  "site": "https://gusi.rest/gusivacademe",
+  "ratings": {
+   "yandex": "4,9 (3773 оценки)",
+   "2gis": "4,9 (2998 оценок)"
+  },
+  "not_to_confuse": [
+   "GUSI в Городе, пл. Карла Маркса",
+   "GUSI на Красном",
+   "GUSI и Пицца",
+   "GUSI в Барнауле"
+  ],
+  "confirmed_by": [
+   "site",
+   "yandex",
+   "2gis",
+   "taplist",
+   "untappd"
+  ]
+ },
+ "beer_draft": [
+  {
+   "name": "MAIN ROAD",
+   "brewery": "GUSI",
+   "style": "Lager - Pale",
+   "abv": 4,
+   "og_percent": 10,
+   "og_source": "этикетка/банка",
+   "ibu": 14,
+   "untappd_rating": 3.73,
+   "servings": [
+    {
+     "ml": 500,
+     "price_rub": 320
+    },
+    {
+     "ml": 1000,
+     "price_rub": 620
+    }
+   ],
+   "status": "постоянная (регулярная линейка)",
+   "taste": "лёгкий лагер, немецкий хмель, мягкая горечь",
+   "color": "светло-золотой, почти прозрачный",
+   "color_hex_estimate": "#D9A62E",
+   "foam": "белая, невысокая",
+   "look_evidence": "фото Untappd из GUSI в Академе 2026-10-31 и 2026-12-01",
+   "label": "белая банка с чёрной дорожной разметкой (пунктир и штрихи), красный щит G, голубая подпись light lager; голубая плашка с цифрами внизу",
+   "image": "menu-photos/labels/main-road.webp",
+   "untappd": "https://untappd.com/beer/1884976",
+   "source": "taplist",
+   "date": "2026-12-22",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "ROLLING WAVES",
+   "brewery": "GUSI",
+   "style": "Lager - Světlé (Czech Pale)",
+   "abv": 4.7,
+   "og_percent": 12,
+   "og_source": "этикетка/банка",
+   "ibu": 19,
+   "untappd_rating": 3.72,
+   "servings": [
+    {
+     "ml": 500,
+     "price_rub": 330
+    },
+    {
+     "ml": 1000,
+     "price_rub": 640
+    }
+   ],
+   "status": "постоянная (регулярная линейка)",
+   "taste": "чешский лежак двухотварочного затора, жатецкий хмель",
+   "color": "золотисто-янтарный, прозрачный",
+   "color_hex_estimate": "#C98A2B",
+   "foam": "белая",
+   "look_evidence": "фото Untappd из GUSI в Академе 2026-09-12 (дегустационный бокал)",
+   "label": "белый фон, чёрные волны, красный щит G, оранжевая подпись czech lager",
+   "image": "menu-photos/labels/rolling-waves.webp",
+   "untappd": "https://untappd.com/beer/1075136",
+   "source": "taplist",
+   "date": "2026-12-22",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "CLEAR SKY",
+   "brewery": "GUSI",
+   "style": "Wheat Beer - Hefeweizen",
+   "abv": 4.7,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 11,
+   "untappd_rating": 3.66,
+   "servings": [
+    {
+     "ml": 500,
+     "price_rub": 330
+    },
+    {
+     "ml": 1000,
+     "price_rub": 640
+    }
+   ],
+   "status": "постоянная (регулярная линейка)",
+   "taste": "мутная пшеничка по-немецки, мягкая и сладковатая",
+   "color": "мутный соломенно-жёлтый",
+   "color_hex_estimate": "#DDB04A",
+   "foam": "белая, кружевом по стеклу",
+   "look_evidence": "фото Untappd из GUSI в Академе 2026-10-19",
+   "label": "белый фон, рисованные облачка с дождём, красный щит G, бирюзовая подпись weizen",
+   "image": "menu-photos/labels/clear-sky.webp",
+   "untappd": "https://untappd.com/beer/1196967",
+   "source": "taplist",
+   "date": "2026-12-22",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "ZENTRALE STRAẞE",
+   "brewery": "GUSI",
+   "style": "Pilsner - German",
+   "abv": 5,
+   "og_percent": 12,
+   "og_source": "этикетка/банка",
+   "ibu": 27,
+   "untappd_rating": 3.84,
+   "servings": [
+    {
+     "ml": 500,
+     "price_rub": 330
+    },
+    {
+     "ml": 1000,
+     "price_rub": 640
+    }
+   ],
+   "status": "постоянная (регулярная линейка)",
+   "taste": "нефильтрованный сухой немецкий пилс, Hallertauer Mittelfrüh",
+   "color": "золотой, слегка мутный",
+   "color_hex_estimate": "#D6A233",
+   "foam": "белая",
+   "look_evidence": "фото Untappd из GUSI в Академе 2026-10-19",
+   "label": "белый верх с красным щитом, снизу чёрно-белое фото европейской улицы",
+   "image": "menu-photos/labels/zentrale-stra-e.webp",
+   "untappd": "https://untappd.com/beer/5553604",
+   "source": "taplist",
+   "date": "2026-12-22",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "BIG ROCK",
+   "brewery": "GUSI",
+   "style": "Brown Ale - English",
+   "abv": 6,
+   "og_percent": 15,
+   "og_source": "этикетка/банка",
+   "ibu": 12,
+   "untappd_rating": 3.71,
+   "servings": [
+    {
+     "ml": 500,
+     "price_rub": 360
+    },
+    {
+     "ml": 1000,
+     "price_rub": 700
+    }
+   ],
+   "status": "постоянная (регулярная линейка)",
+   "taste": "английский браун-эль: орех, карамель, обжаренный солод",
+   "color": "очень тёмный коричневый, почти чёрный",
+   "color_hex_estimate": "#2A1209",
+   "foam": "бежевая",
+   "look_evidence": "фото Untappd из банки, осень 2026, другие места",
+   "label": "белый фон, косая чёрная штриховка скал, красный щит G, бордовая подпись brown ale",
+   "image": "menu-photos/labels/big-rock.webp",
+   "untappd": "https://untappd.com/beer/1206455",
+   "source": "taplist",
+   "date": "2026-12-22",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "BLACK ISLAND",
+   "brewery": "GUSI",
+   "style": "Stout - Irish Dry",
+   "abv": 4,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 21,
+   "untappd_rating": 3.78,
+   "servings": [
+    {
+     "ml": 500,
+     "price_rub": 380
+    },
+    {
+     "ml": 1000,
+     "price_rub": 760
+    }
+   ],
+   "status": "в печатной карте, вне основной пятёрки",
+   "taste": "сухой ирландский стаут: чёрный шоколад, кофе, дымок; на кране с азотом",
+   "color": "чёрный, непрозрачный",
+   "color_hex_estimate": "#0E0907",
+   "foam": "бежевая плотная",
+   "look_evidence": "фото Untappd, осень 2026, другие места",
+   "label": "чёрная, щит и надпись золотые/серебристые, на банке тонкий контур скалы; кеговая этикетка с пометкой nitro stout",
+   "image": "menu-photos/labels/black-island.webp",
+   "untappd": "https://untappd.com/beer/6246705",
+   "source": "taplist",
+   "date": "2026-12-22",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "BEERATHLON",
+   "brewery": "GUSI",
+   "style": "IPA - Other",
+   "abv": 0.5,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 20,
+   "untappd_rating": 3.86,
+   "servings": [
+    {
+     "ml": 500,
+     "price_rub": 320
+    },
+    {
+     "ml": 1000,
+     "price_rub": 640
+    }
+   ],
+   "status": "в печатной карте, вне основной пятёрки",
+   "taste": "безалкогольный IPA, Galaxy и Mosaic",
+   "color": "мутноватый светло-золотой",
+   "color_hex_estimate": "#D9AE3C",
+   "foam": "белая",
+   "look_evidence": "фото Untappd, осень 2026, другие места",
+   "label": "почти пустая белая банка, синий щит G, надпись 0:0",
+   "image": "menu-photos/labels/beerathlon.webp",
+   "untappd": "https://untappd.com/beer/5596118",
+   "source": "taplist",
+   "date": "2026-12-22",
+   "status_of_data": "подтверждено",
+   "ibu_source": "bar_menu"
+  },
+  {
+   "name": "STONE BRIDGE",
+   "brewery": "GUSI",
+   "style": "Lager - Helles",
+   "abv": 4.9,
+   "og_percent": 12,
+   "og_source": "этикетка/банка",
+   "ibu": 19,
+   "untappd_rating": 3.89,
+   "servings": [
+    {
+     "ml": 500,
+     "price_rub": 350
+    },
+    {
+     "ml": 1000,
+     "price_rub": 700
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "мягкий хеллес, цветочно-травяной Spalter Select",
+   "color": "ярко-золотой, прозрачный",
+   "color_hex_estimate": "#D8A21F",
+   "foam": "белая, плотная шапка",
+   "look_evidence": "фото Untappd из GUSI в Академе 2026-12-02",
+   "label": "белая, чёрно-белая гравюра: каменный мост и домики, красный щит",
+   "image": "menu-photos/labels/stone-bridge.webp",
+   "untappd": "https://untappd.com/beer/6793234",
+   "source": "taplist",
+   "date": "2026-12-22",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "MAGIC NIGHT 2027",
+   "brewery": "GUSI",
+   "style": "Sour - Fruited",
+   "abv": 4.5,
+   "og_percent": 12,
+   "og_source": "этикетка/банка",
+   "ibu": 8,
+   "untappd_rating": 4.1,
+   "servings": [
+    {
+     "ml": 500,
+     "price_rub": 470
+    },
+    {
+     "ml": 1000,
+     "price_rub": 940
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "ежегодный зимний эль с мандаринами, 11-й год подряд",
+   "color": "непрозрачный мандариново-оранжевый, как сок",
+   "color_hex_estimate": "#E89A1C",
+   "foam": "тонкая белая, на части фото почти нет",
+   "look_evidence": "фото Untappd 2026-12-18…20, другие места",
+   "label": "зелёная вязаная фактура свитера, мандарин как ёлочный шар с красным бантом и белым щитом",
+   "image": "menu-photos/labels/magic-night-2027.webp",
+   "untappd": "https://untappd.com/beer/7680915",
+   "source": "taplist",
+   "date": "2026-12-22",
+   "status_of_data": "подтверждено"
+  }
+ ],
+ "beer_cans": [
+  {
+   "name": "MAIN ROAD",
+   "brewery": "GUSI",
+   "style": "Lager - Pale",
+   "abv": 4,
+   "og_percent": 10,
+   "og_source": "этикетка/банка",
+   "ibu": 14,
+   "untappd_rating": 3.73,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 350
+    }
+   ],
+   "status": "постоянная (регулярная линейка)",
+   "taste": "лёгкий лагер, немецкий хмель, мягкая горечь",
+   "color": "светло-золотой, почти прозрачный",
+   "color_hex_estimate": "#D9A62E",
+   "foam": "белая, невысокая",
+   "look_evidence": "фото Untappd из GUSI в Академе 2026-10-31 и 2026-12-01",
+   "label": "белая банка с чёрной дорожной разметкой (пунктир и штрихи), красный щит G, голубая подпись light lager; голубая плашка с цифрами внизу",
+   "image": "menu-photos/labels/main-road.webp",
+   "untappd": "https://untappd.com/beer/1884976",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "ROLLING WAVES",
+   "brewery": "GUSI",
+   "style": "Lager - Světlé (Czech Pale)",
+   "abv": 4.7,
+   "og_percent": 12,
+   "og_source": "этикетка/банка",
+   "ibu": 19,
+   "untappd_rating": 3.72,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 360
+    }
+   ],
+   "status": "постоянная (регулярная линейка)",
+   "taste": "чешский лежак двухотварочного затора, жатецкий хмель",
+   "color": "золотисто-янтарный, прозрачный",
+   "color_hex_estimate": "#C98A2B",
+   "foam": "белая",
+   "look_evidence": "фото Untappd из GUSI в Академе 2026-09-12 (дегустационный бокал)",
+   "label": "белый фон, чёрные волны, красный щит G, оранжевая подпись czech lager",
+   "image": "menu-photos/labels/rolling-waves.webp",
+   "untappd": "https://untappd.com/beer/1075136",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "BIG ROCK",
+   "brewery": "GUSI",
+   "style": "Brown Ale - English",
+   "abv": 6,
+   "og_percent": 15,
+   "og_source": "этикетка/банка",
+   "ibu": 12,
+   "untappd_rating": 3.71,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 390
+    }
+   ],
+   "status": "постоянная (регулярная линейка)",
+   "taste": "английский браун-эль: орех, карамель, обжаренный солод",
+   "color": "очень тёмный коричневый, почти чёрный",
+   "color_hex_estimate": "#2A1209",
+   "foam": "бежевая",
+   "look_evidence": "фото Untappd из банки, осень 2026, другие места",
+   "label": "белый фон, косая чёрная штриховка скал, красный щит G, бордовая подпись brown ale",
+   "image": "menu-photos/labels/big-rock.webp",
+   "untappd": "https://untappd.com/beer/1206455",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "CLEAR SKY",
+   "brewery": "GUSI",
+   "style": "Wheat Beer - Hefeweizen",
+   "abv": 4.7,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 11,
+   "untappd_rating": 3.66,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 360
+    }
+   ],
+   "status": "постоянная (регулярная линейка)",
+   "taste": "мутная пшеничка по-немецки, мягкая и сладковатая",
+   "color": "мутный соломенно-жёлтый",
+   "color_hex_estimate": "#DDB04A",
+   "foam": "белая, кружевом по стеклу",
+   "look_evidence": "фото Untappd из GUSI в Академе 2026-10-19",
+   "label": "белый фон, рисованные облачка с дождём, красный щит G, бирюзовая подпись weizen",
+   "image": "menu-photos/labels/clear-sky.webp",
+   "untappd": "https://untappd.com/beer/1196967",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "ZENTRALE STRAẞE",
+   "brewery": "GUSI",
+   "style": "Pilsner - German",
+   "abv": 5,
+   "og_percent": 12,
+   "og_source": "этикетка/банка",
+   "ibu": 27,
+   "untappd_rating": 3.84,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 360
+    }
+   ],
+   "status": "постоянная (регулярная линейка)",
+   "taste": "нефильтрованный сухой немецкий пилс, Hallertauer Mittelfrüh",
+   "color": "золотой, слегка мутный",
+   "color_hex_estimate": "#D6A233",
+   "foam": "белая",
+   "look_evidence": "фото Untappd из GUSI в Академе 2026-10-19",
+   "label": "белый верх с красным щитом, снизу чёрно-белое фото европейской улицы",
+   "image": "menu-photos/labels/zentrale-stra-e.webp",
+   "untappd": "https://untappd.com/beer/5553604",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "CHERRY LADY",
+   "brewery": "GUSI",
+   "style": "Sour - Fruited",
+   "abv": 6.1,
+   "og_percent": 15,
+   "og_source": "этикетка/банка",
+   "ibu": 8,
+   "untappd_rating": 4.01,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 470
+    }
+   ],
+   "status": "в печатной карте, вне основной пятёрки",
+   "taste": "кисло-сладкий эль на вишнёвом соке",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "малиновый фон, профиль женщины с чёрными волосами и бордовыми цветами",
+   "image": "menu-photos/labels/cherry-lady.webp",
+   "untappd": "https://untappd.com/beer/4859690",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "BLACK ISLAND",
+   "brewery": "GUSI",
+   "style": "Stout - Irish Dry",
+   "abv": 4,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 21,
+   "untappd_rating": 3.78,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 410
+    }
+   ],
+   "status": "в печатной карте, вне основной пятёрки",
+   "taste": "сухой ирландский стаут: чёрный шоколад, кофе, дымок; на кране с азотом",
+   "color": "чёрный, непрозрачный",
+   "color_hex_estimate": "#0E0907",
+   "foam": "бежевая плотная",
+   "look_evidence": "фото Untappd, осень 2026, другие места",
+   "label": "чёрная, щит и надпись золотые/серебристые, на банке тонкий контур скалы; кеговая этикетка с пометкой nitro stout",
+   "image": "menu-photos/labels/black-island.webp",
+   "untappd": "https://untappd.com/beer/6246705",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Sangre Del Toro",
+   "brewery": "GUSI",
+   "style": "Sour - Tomato / Vegetable Gose",
+   "abv": 3.4,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 8,
+   "untappd_rating": 4.15,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 470
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "коллаб с Taqueria Del Centro: мичелада, томат, грейпфрут, апельсин, чипотле",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "красно-чёрный мексиканский череп, сбоку белая полоса",
+   "image": "menu-photos/labels/sangre-del-toro.webp",
+   "untappd": "https://untappd.com/beer/3863997",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "BLOODY JUANITA",
+   "brewery": "GUSI",
+   "style": "Sour - Tomato / Vegetable Gose",
+   "abv": 5.5,
+   "og_percent": 15,
+   "og_source": "этикетка/банка",
+   "ibu": 9,
+   "untappd_rating": 4.11,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 470
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "томат, лайм, копчёная паприка, соус чамой",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "терракотовый фон, девушка с гримом Катрины",
+   "image": "menu-photos/labels/bloody-juanita.webp",
+   "untappd": "https://untappd.com/beer/4753937",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "HOPPY SKY",
+   "brewery": "GUSI",
+   "style": "Wheat Beer - Hopfenweisse",
+   "abv": 7.2,
+   "og_percent": 16,
+   "og_source": "этикетка/банка",
+   "ibu": 26,
+   "untappd_rating": 3.9,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 460
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "пшеничное сухого охмеления, Galaxy и El Dorado",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "голубое небо с облаками",
+   "image": "menu-photos/labels/hoppy-sky.webp",
+   "untappd": "https://untappd.com/beer/6623403",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "WHITE SKY 2",
+   "brewery": "GUSI",
+   "style": "Wheat Beer - Witbier / Blanche",
+   "abv": 4.8,
+   "og_percent": 12,
+   "og_source": "этикетка/банка",
+   "ibu": 7,
+   "untappd_rating": 3.92,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 390
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "витбир: цедра грейпфрута и кориандр",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "голубые горы, ели, олень",
+   "image": "menu-photos/labels/white-sky-2.webp",
+   "untappd": "https://untappd.com/beer/6774446",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "ZENTRALER PLATZ",
+   "brewery": "GUSI",
+   "style": "Lager - Dortmunder / Export",
+   "abv": 5.6,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 35,
+   "untappd_rating": 3.86,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 400
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "дортмундер, Mittelfrüh и Saphir",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белая, гравюра городской площади",
+   "image": "menu-photos/labels/zentraler-platz.webp",
+   "untappd": "https://untappd.com/beer/6657826",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "STONE BRIDGE",
+   "brewery": "GUSI",
+   "style": "Lager - Helles",
+   "abv": 4.9,
+   "og_percent": 12,
+   "og_source": "этикетка/банка",
+   "ibu": 19,
+   "untappd_rating": 3.89,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 370
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "мягкий хеллес, цветочно-травяной Spalter Select",
+   "color": "ярко-золотой, прозрачный",
+   "color_hex_estimate": "#D8A21F",
+   "foam": "белая, плотная шапка",
+   "look_evidence": "фото Untappd из GUSI в Академе 2026-12-02",
+   "label": "белая, чёрно-белая гравюра: каменный мост и домики, красный щит",
+   "image": "menu-photos/labels/stone-bridge.webp",
+   "untappd": "https://untappd.com/beer/6793234",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "FLIP FLOP 56 | banana • orange • pomegranate • white peach",
+   "brewery": "GUSI",
+   "style": "Sour - Smoothie / Pastry",
+   "abv": 5.5,
+   "og_percent": 15,
+   "og_source": "этикетка/банка",
+   "ibu": 7,
+   "untappd_rating": 4.14,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 510
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "густой фруктовый смузи-сауэр",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белый фон, рамка из сочных фруктов, в надписи вместо буквы I шлёпанец",
+   "image": "menu-photos/labels/flip-flop-56-banana-orange-pomegranate-white-peach.webp",
+   "untappd": "https://untappd.com/beer/6820425",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "FLIP FLOP 57 | banana • black currant • passion fruit • raspberry",
+   "brewery": "GUSI",
+   "style": "Sour - Smoothie / Pastry",
+   "abv": 5.5,
+   "og_percent": 15,
+   "og_source": "этикетка/банка",
+   "ibu": 7,
+   "untappd_rating": 4.31,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 510
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "густой фруктовый смузи-сауэр",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белый фон, рамка из сочных фруктов, в надписи вместо буквы I шлёпанец",
+   "image": "menu-photos/labels/flip-flop-57-banana-black-currant-passion-fruit-ra.webp",
+   "untappd": "https://untappd.com/beer/6998957",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "HOOLA HOOP 23 | lime • mint • pineapple",
+   "brewery": "GUSI",
+   "style": "Sour - Fruited Berliner Weisse",
+   "abv": 4,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 7,
+   "untappd_rating": 4.13,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 470
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "лёгкий фруктовый берлинер",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белый фон, кольцо-обруч из фруктов вокруг красного щита",
+   "image": "menu-photos/labels/hoola-hoop-23-lime-mint-pineapple.webp",
+   "untappd": "https://untappd.com/beer/6841845",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "HOOLA HOOP 24 | blackberry • blueberry • calamansi",
+   "brewery": "GUSI",
+   "style": "Sour - Fruited Berliner Weisse",
+   "abv": 4,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 7,
+   "untappd_rating": 4.08,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 470
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "лёгкий фруктовый берлинер",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белый фон, кольцо-обруч из фруктов вокруг красного щита",
+   "image": "menu-photos/labels/hoola-hoop-24-blackberry-blueberry-calamansi.webp",
+   "untappd": "https://untappd.com/beer/6911062",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "HOOLA HOOP 25 | strawberry • lime",
+   "brewery": "GUSI",
+   "style": "Sour - Fruited Berliner Weisse",
+   "abv": 4,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 7,
+   "untappd_rating": 4.05,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 470
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "лёгкий фруктовый берлинер",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белый фон, кольцо-обруч из фруктов вокруг красного щита",
+   "image": "menu-photos/labels/hoola-hoop-25-strawberry-lime.webp",
+   "untappd": "https://untappd.com/beer/7631084",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "SALT & LIME",
+   "brewery": "GUSI",
+   "style": "Sour - Fruited Gose",
+   "abv": 4.7,
+   "og_percent": 12,
+   "og_source": "этикетка/банка",
+   "ibu": 8,
+   "untappd_rating": 3.98,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 410
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "гозе с лаймом и солью, коллаб с бургерной SPOT & CHOO’S",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "бело-зелёный градиент, красная надпись",
+   "image": "menu-photos/labels/salt-lime.webp",
+   "untappd": "https://untappd.com/beer/6729261",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "SALT LAKE 3 | cactus • mint",
+   "brewery": "GUSI",
+   "style": "Sour - Fruited Gose",
+   "abv": 4.5,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 8,
+   "untappd_rating": 4.1,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 470
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "гозе: кактус, мята, соль",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "розовое озеро, лодка и кактусы",
+   "image": "menu-photos/labels/salt-lake-3-cactus-mint.webp",
+   "untappd": "https://untappd.com/beer/7219058",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "HIGH LAND 9 | krush • simcoe",
+   "brewery": "GUSI",
+   "style": "Pale Ale - American",
+   "abv": 5.1,
+   "og_percent": 13,
+   "og_source": "этикетка/банка",
+   "ibu": 30,
+   "untappd_rating": 3.99,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 420
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "американский пейл-эль, Krush и Simcoe",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белый верх, зелёные горы",
+   "image": "menu-photos/labels/high-land-9-krush-simcoe.webp",
+   "untappd": "https://untappd.com/beer/6854118",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "HAZY HILL 7 | amarillo lupomax • citra cryo • mosaic cryo • nectaron • riwaka",
+   "brewery": "GUSI",
+   "style": "IPA - New England / Hazy",
+   "abv": 7,
+   "og_percent": 16,
+   "og_source": "этикетка/банка",
+   "ibu": 30,
+   "untappd_rating": 4.04,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 500
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "мутный IPA двойного охмеления",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "туманный рассвет в холмах, амбар",
+   "image": "menu-photos/labels/hazy-hill-7-amarillo-lupomax-citra-cryo-mosaic-cry.webp",
+   "untappd": "https://untappd.com/beer/6657806",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "TITITEA",
+   "brewery": "GUSI",
+   "style": "IPA - New Zealand",
+   "abv": 6.4,
+   "og_percent": 16,
+   "og_source": "этикетка/банка",
+   "ibu": 30,
+   "untappd_rating": 4.18,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 500
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "мутный новозеландский IPA",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белый верх, чёрные горы и зелёный маорийский орнамент",
+   "image": "menu-photos/labels/tititea.webp",
+   "untappd": "https://untappd.com/beer/6682660",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "CODE PILS",
+   "brewery": "GUSI",
+   "style": "Pilsner - American",
+   "abv": 5.4,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 40,
+   "untappd_rating": 4.07,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 450
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "пилс Западного побережья к ИТ-конференции Code Fest",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белая, объёмные иконки ИТ и логотип Code Fest",
+   "image": "menu-photos/labels/code-pils.webp",
+   "untappd": "https://untappd.com/beer/6649217",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "WEST SIB PILS 2",
+   "brewery": "GUSI",
+   "style": "Pilsner - American",
+   "abv": 5.5,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 40,
+   "untappd_rating": 4.02,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 440
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "пилс Западного побережья: Mosaic, HBC 522, Simcoe",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "оранжевый лес, чёрный паровоз",
+   "image": "menu-photos/labels/west-sib-pils-2.webp",
+   "untappd": "https://untappd.com/beer/6998958",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "ME GOOSTA 4",
+   "brewery": "GUSI",
+   "style": "IPA - Triple New England / Hazy",
+   "abv": 9.5,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 40,
+   "untappd_rating": 4.0,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 570
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "тройной мутный IPA, самое крепкое в списке",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "три гуся в сомбреро в пустыне: хмель, белый костюм, чемодан IPA",
+   "image": "menu-photos/labels/me-goosta-4.webp",
+   "untappd": "https://untappd.com/beer/6710923",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Я из Сибири",
+   "brewery": "GUSI",
+   "style": "Pale Ale - Other",
+   "abv": 5.3,
+   "og_percent": 14,
+   "og_source": "этикетка/банка",
+   "ibu": 30,
+   "untappd_rating": 4.06,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 450
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "холодный пейл-эль с побегами сибирской ели, коллаб с художником STEVENSEVEN",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "чёрная, белая каллиграфия «Я из Сибири»",
+   "image": "menu-photos/labels/я-из-сибири.webp",
+   "untappd": "https://untappd.com/beer/5877314",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "ИНЕЙ",
+   "brewery": "GUSI",
+   "style": "IPA - Cold",
+   "abv": 6.4,
+   "og_percent": 16,
+   "og_source": "этикетка/банка",
+   "ibu": 30,
+   "untappd_rating": 4.03,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 460
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "холодный IPA, Mosaic и Riwaka",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "синий зимний лес в инее",
+   "image": "menu-photos/labels/иней.webp",
+   "untappd": "https://untappd.com/beer/7631079",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "GREEN GOOSE",
+   "brewery": "GUSI",
+   "style": "IPA - American",
+   "abv": 6.5,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 40,
+   "untappd_rating": 4.01,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 440
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "IPA Западного побережья, Citra и Mosaic",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белая, зелёное гусиное перо",
+   "image": "menu-photos/labels/green-goose.webp",
+   "untappd": "https://untappd.com/beer/6837445",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "KAPA HAKA",
+   "brewery": "GUSI",
+   "style": "IPA - Session New England / Hazy",
+   "abv": 5,
+   "og_percent": 12,
+   "og_source": "этикетка/банка",
+   "ibu": 40,
+   "untappd_rating": 4.02,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 460
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "сессионный мутный IPA к 12-летию пивоварни",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "маорийский орнамент и танцоры, 12 years of GUSI",
+   "image": "menu-photos/labels/kapa-haka.webp",
+   "untappd": "https://untappd.com/beer/6868787",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "SEVEN DAYS 25 | citra cryo • motueka • nectaron",
+   "brewery": "GUSI",
+   "style": "Pale Ale - New England / Hazy",
+   "abv": 5.6,
+   "og_percent": 14,
+   "og_source": "этикетка/банка",
+   "ibu": 30,
+   "untappd_rating": 4.14,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 470
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "пейл-эль «на каждый день», номерная серия с разным хмелем",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белая, радужный столбик дней недели и крупный номер версии",
+   "image": "menu-photos/labels/seven-days-25-citra-cryo-motueka-nectaron.webp",
+   "untappd": "https://untappd.com/beer/6809075",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "SEVEN DAYS 26 | galaxy • mosaic • nectaron cryo",
+   "brewery": "GUSI",
+   "style": "Pale Ale - New England / Hazy",
+   "abv": 5.4,
+   "og_percent": 14,
+   "og_source": "этикетка/банка",
+   "ibu": 30,
+   "untappd_rating": 4.1,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 470
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "пейл-эль «на каждый день», номерная серия с разным хмелем",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белая, радужный столбик дней недели и крупный номер версии",
+   "image": "menu-photos/labels/seven-days-26-galaxy-mosaic-nectaron-cryo.webp",
+   "untappd": "https://untappd.com/beer/7219057",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu 5",
+   "brewery": "GUSI",
+   "style": "Pilsner - New Zealand",
+   "abv": 5.6,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 30,
+   "untappd_rating": 3.99,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 410
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "новозеландский пилс, Nelson Sauvin и Rakau",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белая, весь фон занят длинным новозеландским топонимом",
+   "image": "menu-photos/labels/tau-ma-ta-wha-ka-tan-gi-han-ga-ko-au-au-ota-ma-tea.webp",
+   "untappd": "https://untappd.com/beer/6640913",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "BEERATHLON",
+   "brewery": "GUSI",
+   "style": "IPA - Other",
+   "abv": 0.5,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 20,
+   "untappd_rating": 3.86,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 350
+    }
+   ],
+   "status": "в печатной карте, вне основной пятёрки",
+   "taste": "безалкогольный IPA, Galaxy и Mosaic",
+   "color": "мутноватый светло-золотой",
+   "color_hex_estimate": "#D9AE3C",
+   "foam": "белая",
+   "look_evidence": "фото Untappd, осень 2026, другие места",
+   "label": "почти пустая белая банка, синий щит G, надпись 0:0",
+   "image": "menu-photos/labels/beerathlon.webp",
+   "untappd": "https://untappd.com/beer/5596118",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "ZERO HOOP",
+   "brewery": "GUSI",
+   "style": "Sour - Fruited Berliner Weisse",
+   "abv": 0.5,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 7,
+   "untappd_rating": 3.99,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 430
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "б/а берлинер: маракуйя, апельсин",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "брызги воды, апельсин и маракуйя кольцом, синий щит",
+   "image": "menu-photos/labels/zero-hoop.webp",
+   "untappd": "https://untappd.com/beer/6868785",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "BEERSWIM",
+   "brewery": "GUSI",
+   "style": "Lager - Other",
+   "abv": 0.5,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 16,
+   "untappd_rating": 4,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 340
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "б/а лагер, Cascade и Citra",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белая, плавательные очки, синий щит",
+   "image": "menu-photos/labels/beerswim.webp",
+   "untappd": "https://untappd.com/beer/7650570",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "FLIP FLOP 58 | mango • pink guava • wild strawberry",
+   "brewery": "GUSI",
+   "style": "Sour - Smoothie / Pastry",
+   "abv": 5.5,
+   "og_percent": 15,
+   "og_source": "этикетка/банка",
+   "ibu": 7,
+   "untappd_rating": 4.16,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 510
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "густой фруктовый смузи-сауэр",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белый фон, рамка из сочных фруктов, в надписи вместо буквы I шлёпанец",
+   "image": "menu-photos/labels/flip-flop-58-mango-pink-guava-wild-strawberry.webp",
+   "untappd": "https://untappd.com/beer/7674400",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "ПОМИДОР",
+   "brewery": "GUSI",
+   "style": "Sour - Tomato / Vegetable Gose",
+   "abv": 5,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 7,
+   "untappd_rating": 4.19,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 490
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "томатный гозе: укроп, чеснок, перец",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "кольцо из помидоров, чеснока и укропа",
+   "image": "menu-photos/labels/помидор.webp",
+   "untappd": "https://untappd.com/beer/7687295",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "MAGIC NIGHT 2027",
+   "brewery": "GUSI",
+   "style": "Sour - Fruited",
+   "abv": 4.5,
+   "og_percent": 12,
+   "og_source": "этикетка/банка",
+   "ibu": 8,
+   "untappd_rating": 4.1,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 490
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "ежегодный зимний эль с мандаринами, 11-й год подряд",
+   "color": "непрозрачный мандариново-оранжевый, как сок",
+   "color_hex_estimate": "#E89A1C",
+   "foam": "тонкая белая, на части фото почти нет",
+   "look_evidence": "фото Untappd 2026-12-18…20, другие места",
+   "label": "зелёная вязаная фактура свитера, мандарин как ёлочный шар с красным бантом и белым щитом",
+   "image": "menu-photos/labels/magic-night-2027.webp",
+   "untappd": "https://untappd.com/beer/7680915",
+   "source": "taplist",
+   "date": "2026-12-07",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "KAYAKING & CANOEING",
+   "brewery": "GUSI",
+   "style": "Pilsner - Other",
+   "abv": 0.5,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 21,
+   "untappd_rating": 3.94,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 320
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "б/а пилс",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белая, двое в жёлтом каноэ, синий щит",
+   "image": "menu-photos/labels/kayaking-canoeing.webp",
+   "untappd": "https://untappd.com/beer/6793238",
+   "source": "taplist",
+   "date": "2026-09-21",
+   "status_of_data": "подтверждено",
+   "note": "раздел давно не обновлялся, наличие сейчас неизвестно"
+  },
+  {
+   "name": "Stella Artois 0.0%",
+   "brewery": "Stella Artois",
+   "style": "Lager - Pale",
+   "abv": 0,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 0,
+   "untappd_rating": 2.78,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 440
+    }
+   ],
+   "status": "гостевая",
+   "taste": null,
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "бело-синяя, красный картуш Stella Artois",
+   "image": "menu-photos/labels/stella-artois-0-0.webp",
+   "untappd": "https://untappd.com/beer/3828614",
+   "source": "taplist",
+   "date": "2026-09-21",
+   "status_of_data": "подтверждено",
+   "note": "раздел давно не обновлялся, наличие сейчас неизвестно"
+  },
+  {
+   "name": "РВИ МЕХА",
+   "brewery": "GUSI",
+   "style": "Sour - Fruited Berliner Weisse",
+   "abv": 4,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": 7,
+   "untappd_rating": 4.04,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 470
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "берлинер с красной смородиной и клюквой, коллаб с одноимённой группой",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белая, рваные разноцветные буквы",
+   "image": "menu-photos/labels/рви-меха.webp",
+   "untappd": "https://untappd.com/beer/6710932",
+   "source": "taplist",
+   "date": "2026-09-17",
+   "status_of_data": "подтверждено",
+   "note": "раздел давно не обновлялся, наличие сейчас неизвестно"
+  },
+  {
+   "name": "ICE CREAM 6 | banana • melon • watermelon",
+   "brewery": "GUSI",
+   "style": "Sour - Smoothie / Pastry",
+   "abv": 5.5,
+   "og_percent": 15,
+   "og_source": "этикетка/банка",
+   "ibu": 8,
+   "untappd_rating": 4.26,
+   "servings": [
+    {
+     "ml": 450,
+     "price_rub": 510
+    }
+   ],
+   "status": "сменная/лимитированная",
+   "taste": "смузи-сауэр с ванилью",
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "белая, рожок мороженого и фрукты",
+   "image": "menu-photos/labels/ice-cream-6-banana-melon-watermelon.webp",
+   "untappd": "https://untappd.com/beer/4859686",
+   "source": "taplist",
+   "date": "2026-09-17",
+   "status_of_data": "подтверждено",
+   "note": "раздел давно не обновлялся, наличие сейчас неизвестно"
+  }
+ ],
+ "cider": [
+  {
+   "name": "Сидр #1 Сухой",
+   "brewery": "DaDa Cider",
+   "style": "Cider - Dry",
+   "abv": 5.5,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": null,
+   "untappd_rating": 3.93,
+   "servings": [
+    {
+     "ml": 500,
+     "price_rub": 500
+    }
+   ],
+   "status": "гостевая",
+   "taste": null,
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "зелёная, круглый витраж",
+   "image": "menu-photos/labels/сидр-1-сухой.webp",
+   "untappd": "https://untappd.com/beer/3063743",
+   "source": "taplist",
+   "date": "2026-04-28",
+   "status_of_data": "подтверждено",
+   "note": "раздел не обновлялся с апреля 2026"
+  },
+  {
+   "name": "Сидр #3 Полусладкий",
+   "brewery": "DaDa Cider",
+   "style": "Cider - Traditional / Apfelwein",
+   "abv": 4,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": null,
+   "untappd_rating": 4.09,
+   "servings": [
+    {
+     "ml": 500,
+     "price_rub": 500
+    }
+   ],
+   "status": "гостевая",
+   "taste": null,
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "розовая, круглый витраж",
+   "image": "menu-photos/labels/сидр-3-полусладкий.webp",
+   "untappd": "https://untappd.com/beer/3239048",
+   "source": "taplist",
+   "date": "2026-04-28",
+   "status_of_data": "подтверждено",
+   "note": "раздел не обновлялся с апреля 2026"
+  },
+  {
+   "name": "Сидр #2 Полусухой",
+   "brewery": "DaDa Cider",
+   "style": "Cider - Traditional / Apfelwein",
+   "abv": 5,
+   "og_percent": null,
+   "og_source": null,
+   "ibu": null,
+   "untappd_rating": 4.06,
+   "servings": [
+    {
+     "ml": 500,
+     "price_rub": 500
+    }
+   ],
+   "status": "гостевая",
+   "taste": null,
+   "color": null,
+   "color_hex_estimate": null,
+   "foam": null,
+   "look_evidence": null,
+   "label": "жёлтая, круглый витраж",
+   "image": "menu-photos/labels/сидр-2-полусухой.webp",
+   "untappd": "https://untappd.com/beer/3253011",
+   "source": "taplist",
+   "date": "2026-04-28",
+   "status_of_data": "подтверждено",
+   "note": "раздел не обновлялся с апреля 2026"
+  }
+ ],
+ "drinks": {
+  "nastoiki": [
+   {
+    "name": "Юдзу",
+    "category": "настойка собственного приготовления",
+    "volume_ml": 40,
+    "price_rub": 230,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Черноплодка",
+    "category": "настойка собственного приготовления",
+    "volume_ml": 40,
+    "price_rub": 230,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Апельсиновая",
+    "category": "настойка собственного приготовления",
+    "volume_ml": 40,
+    "price_rub": 230,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Имбирная",
+    "category": "настойка собственного приготовления",
+    "volume_ml": 40,
+    "price_rub": 230,
+    "note": "с мёдом и лимоном, острая",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Хреновуха",
+    "category": "настойка собственного приготовления",
+    "volume_ml": 40,
+    "price_rub": 230,
+    "note": "острая",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "в меню Яндекса отдельной строкой нет, но упомянута в описании борща",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Limoncello сливочная",
+    "category": "настойка собственного приготовления",
+    "volume_ml": 40,
+    "price_rub": 230,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Сливочная ирландская",
+    "category": "настойка собственного приготовления",
+    "volume_ml": 40,
+    "price_rub": 230,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Клубнично-сливочная",
+    "category": "настойка собственного приготовления",
+    "volume_ml": 40,
+    "price_rub": 230,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Облепиха-манго-апельсин",
+    "category": "настойка собственного приготовления",
+    "volume_ml": 40,
+    "price_rub": 230,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Сибирский коллайдер на коньяке",
+    "category": "настойка собственного приготовления",
+    "volume_ml": 40,
+    "price_rub": 230,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "nastoiki_sets": [
+   {
+    "name": "Дегустация настоек, 4 шт",
+    "category": "настойки",
+    "volume_ml": null,
+    "price_rub": 860,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Дегустация настоек, 8 шт",
+    "category": "настойки",
+    "volume_ml": null,
+    "price_rub": 1700,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Настойка в подарочной бутылке 500 мл",
+    "category": "настойки",
+    "volume_ml": null,
+    "price_rub": 2500,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "beer_tasting": [
+   {
+    "name": "Пивная дегустация: 5 сортов с крана по 100 мл",
+    "category": "пиво",
+    "volume_ml": 500,
+    "price_rub": 450,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "cocktails": [
+   {
+    "name": "Mango Sour",
+    "category": "коктейль",
+    "volume_ml": null,
+    "price_rub": 490,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Gin Tonic",
+    "category": "коктейль",
+    "volume_ml": null,
+    "price_rub": 490,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "White Russian",
+    "category": "коктейль",
+    "volume_ml": null,
+    "price_rub": 490,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Mojito",
+    "category": "коктейль",
+    "volume_ml": null,
+    "price_rub": 550,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Daiquiri",
+    "category": "коктейль",
+    "volume_ml": null,
+    "price_rub": 550,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Milk Punch",
+    "category": "коктейль",
+    "volume_ml": null,
+    "price_rub": 550,
+    "note": "виноград, лемонграсс",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Long Island",
+    "category": "коктейль",
+    "volume_ml": null,
+    "price_rub": 650,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Margarita",
+    "category": "коктейль",
+    "volume_ml": null,
+    "price_rub": 650,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Negroni",
+    "category": "коктейль",
+    "volume_ml": null,
+    "price_rub": 650,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Aperol Spritz",
+    "category": "коктейль",
+    "volume_ml": null,
+    "price_rub": 650,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Sarti Spritz",
+    "category": "коктейль",
+    "volume_ml": null,
+    "price_rub": 650,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Campari Spritz",
+    "category": "коктейль",
+    "volume_ml": null,
+    "price_rub": 650,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "vodka": [
+   {
+    "name": "Orthodox",
+    "category": "водка",
+    "volume_ml": 40,
+    "price_rub": 280,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Beluga Noble",
+    "category": "водка",
+    "volume_ml": 40,
+    "price_rub": 300,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Beluga Transatlantic",
+    "category": "водка",
+    "volume_ml": 40,
+    "price_rub": 360,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Skyy",
+    "category": "водка",
+    "volume_ml": 40,
+    "price_rub": 460,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "tequila": [
+   {
+    "name": "Buen Amigo Silver",
+    "category": "текила",
+    "volume_ml": 40,
+    "price_rub": 380,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Jose Cuervo Silver",
+    "category": "текила",
+    "volume_ml": 40,
+    "price_rub": 420,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Jose Cuervo Reposado",
+    "category": "текила",
+    "volume_ml": 40,
+    "price_rub": 420,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Espolon Silver",
+    "category": "текила",
+    "volume_ml": 40,
+    "price_rub": 560,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Espolon Reposado",
+    "category": "текила",
+    "volume_ml": 40,
+    "price_rub": 680,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "rum": [
+   {
+    "name": "Barcelo Blanco",
+    "category": "ром",
+    "volume_ml": 40,
+    "price_rub": 340,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Barcelo Dorado",
+    "category": "ром",
+    "volume_ml": 40,
+    "price_rub": 340,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Brugal Anejo",
+    "category": "ром",
+    "volume_ml": 40,
+    "price_rub": 420,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "gin": [
+   {
+    "name": "Green Baboon",
+    "category": "джин",
+    "volume_ml": 40,
+    "price_rub": 290,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Hoppers",
+    "category": "джин",
+    "volume_ml": 40,
+    "price_rub": 330,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Bulldog",
+    "category": "джин",
+    "volume_ml": 40,
+    "price_rub": 490,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "aperitif": [
+   {
+    "name": "Cinzano Bianco / Rosso",
+    "category": "аперитив, ликёр, вермут",
+    "volume_ml": 40,
+    "price_rub": 270,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Sambuca",
+    "category": "аперитив, ликёр, вермут",
+    "volume_ml": 40,
+    "price_rub": 320,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Sarti",
+    "category": "аперитив, ликёр, вермут",
+    "volume_ml": 40,
+    "price_rub": 380,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Campari",
+    "category": "аперитив, ликёр, вермут",
+    "volume_ml": 40,
+    "price_rub": 420,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Aperol",
+    "category": "аперитив, ликёр, вермут",
+    "volume_ml": 40,
+    "price_rub": 420,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Jagermeister",
+    "category": "аперитив, ликёр, вермут",
+    "volume_ml": 40,
+    "price_rub": 420,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "cognac": [
+   {
+    "name": "Ной 5 лет",
+    "category": "коньяк, бренди",
+    "volume_ml": 40,
+    "price_rub": 360,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Ной 7 лет",
+    "category": "коньяк, бренди",
+    "volume_ml": 40,
+    "price_rub": 420,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Torres 10 Gran Reserva",
+    "category": "коньяк, бренди",
+    "volume_ml": 40,
+    "price_rub": 540,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Courvoisier VS",
+    "category": "коньяк, бренди",
+    "volume_ml": 40,
+    "price_rub": 620,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Courvoisier VSOP",
+    "category": "коньяк, бренди",
+    "volume_ml": 40,
+    "price_rub": 760,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "whisky": [
+   {
+    "name": "Troublemaker",
+    "category": "виски",
+    "volume_ml": 40,
+    "price_rub": 290,
+    "note": "ирландский",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Kilbeggan",
+    "category": "виски",
+    "volume_ml": 40,
+    "price_rub": 480,
+    "note": "ирландский",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Jameson",
+    "category": "виски",
+    "volume_ml": 40,
+    "price_rub": 590,
+    "note": "ирландский",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Bowmore 12",
+    "category": "виски",
+    "volume_ml": 40,
+    "price_rub": 890,
+    "note": "односолодовый",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Macallan 12",
+    "category": "виски",
+    "volume_ml": 40,
+    "price_rub": 1850,
+    "note": "односолодовый",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Lagavulin 16",
+    "category": "виски",
+    "volume_ml": 40,
+    "price_rub": 1850,
+    "note": "односолодовый",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Black Ram",
+    "category": "виски",
+    "volume_ml": 40,
+    "price_rub": 300,
+    "note": "купажированный",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Old Smuggler",
+    "category": "виски",
+    "volume_ml": 40,
+    "price_rub": 360,
+    "note": "купажированный, в карте написано Old Smoggler",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Famous Grouse",
+    "category": "виски",
+    "volume_ml": 40,
+    "price_rub": 420,
+    "note": "купажированный",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Jim Beam Classic",
+    "category": "виски",
+    "volume_ml": 40,
+    "price_rub": 460,
+    "note": "бурбон",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Jim Beam Red Stag / Apple",
+    "category": "виски",
+    "volume_ml": 40,
+    "price_rub": 520,
+    "note": "бурбон",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Maker’s Mark",
+    "category": "виски",
+    "volume_ml": 40,
+    "price_rub": 680,
+    "note": "бурбон",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "wine": [
+   {
+    "name": "Chateau Tamagne Par La Mer Zweigelt",
+    "category": "вино",
+    "volume_ml": 125,
+    "price_rub": 420,
+    "note": "красное сухое",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Inkerman Chateau Rouge",
+    "category": "вино",
+    "volume_ml": 125,
+    "price_rub": 420,
+    "note": "красное полусухое",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Di Caspico Red Semi-Sweet",
+    "category": "вино",
+    "volume_ml": 125,
+    "price_rub": 420,
+    "note": "красное полусладкое",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Chateau Tamagne Par La Mer Sauvignon",
+    "category": "вино",
+    "volume_ml": 125,
+    "price_rub": 420,
+    "note": "белое сухое",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Inkerman Chateau Blanc",
+    "category": "вино",
+    "volume_ml": 125,
+    "price_rub": 420,
+    "note": "белое полусухое",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Di Caspico Special Edition",
+    "category": "вино",
+    "volume_ml": 125,
+    "price_rub": 420,
+    "note": "белое полусладкое",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Cinzano To-Spritz",
+    "category": "игристое, бутылка",
+    "volume_ml": 750,
+    "price_rub": 2500,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Cinzano Prosecco",
+    "category": "игристое, бутылка",
+    "volume_ml": 750,
+    "price_rub": 3500,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Cinzano Asti",
+    "category": "игристое, бутылка",
+    "volume_ml": 750,
+    "price_rub": 3500,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Глинтвейн на красном или белом вине",
+    "category": "глинтвейн",
+    "volume_ml": null,
+    "price_rub": 450,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "non_alcoholic": [
+   {
+    "name": "Лимонад «Манго-кокос с апельсином и маракуйей»",
+    "category": "лимонад в графине",
+    "volume_ml": null,
+    "price_rub": 560,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Лимонад «Юдзу-мята»",
+    "category": "лимонад в графине",
+    "volume_ml": null,
+    "price_rub": 560,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Лимонад «Смородина-пало санто»",
+    "category": "лимонад в графине",
+    "volume_ml": null,
+    "price_rub": 560,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Лимонад «Клубника-саган дайля»",
+    "category": "лимонад в графине",
+    "volume_ml": null,
+    "price_rub": 560,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Молочный коктейль",
+    "category": "авторский",
+    "volume_ml": 250,
+    "price_rub": 340,
+    "note": "по воскресеньям детям в подарок",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Глинтвейн б/а вишнёвый",
+    "category": "б/а глинтвейн",
+    "volume_ml": 200,
+    "price_rub": 340,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Глинтвейн б/а яблочный",
+    "category": "б/а глинтвейн",
+    "volume_ml": 200,
+    "price_rub": 340,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Морс брусничный",
+    "category": "морс",
+    "volume_ml": 500,
+    "price_rub": 280,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Морс облепиховый",
+    "category": "морс",
+    "volume_ml": 500,
+    "price_rub": 280,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Yagodka lime/lemon",
+    "category": "лимонад собственной марки пивоварни / тоник",
+    "volume_ml": 330,
+    "price_rub": 220,
+    "note": "банка",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Yagodka cherry/raspberry",
+    "category": "лимонад собственной марки пивоварни / тоник",
+    "volume_ml": 330,
+    "price_rub": 220,
+    "note": "банка",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Yagodka mango/passion fruit",
+    "category": "лимонад собственной марки пивоварни / тоник",
+    "volume_ml": 330,
+    "price_rub": 220,
+    "note": "банка, нет в меню Яндекса",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": null,
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Rich Tonic",
+    "category": "лимонад собственной марки пивоварни / тоник",
+    "volume_ml": 330,
+    "price_rub": 290,
+    "note": "банка",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Coca-Cola",
+    "category": "газировка",
+    "volume_ml": 250,
+    "price_rub": 290,
+    "note": "стекло",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Сок в ассортименте",
+    "category": "сок",
+    "volume_ml": 250,
+    "price_rub": 240,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Baikal Pearl",
+    "category": "вода",
+    "volume_ml": 260,
+    "price_rub": 280,
+    "note": "без газа",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Baikal Reserve",
+    "category": "вода",
+    "volume_ml": 260,
+    "price_rub": 280,
+    "note": "газ",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "hot": [
+   {
+    "name": "Чай листовой: ассам, сенча, эрл грей, с жасмином, иван-чай, молочный улун",
+    "category": "чай в чайнике",
+    "volume_ml": null,
+    "price_rub": 250,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Чай фирменный: маракуйя-апельсин, облепиховый, имбирный, лесной пирог",
+    "category": "чай в чайнике",
+    "volume_ml": null,
+    "price_rub": 420,
+    "note": null,
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Эспрессо",
+    "category": "кофе и какао",
+    "volume_ml": null,
+    "price_rub": 220,
+    "note": "40 мл",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Американо",
+    "category": "кофе и какао",
+    "volume_ml": null,
+    "price_rub": 220,
+    "note": "200 мл",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Латте / капучино",
+    "category": "кофе и какао",
+    "volume_ml": null,
+    "price_rub": 300,
+    "note": "300 мл",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Раф ванильный",
+    "category": "кофе и какао",
+    "volume_ml": null,
+    "price_rub": 320,
+    "note": "300 мл",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   },
+   {
+    "name": "Какао с зефиром",
+    "category": "кофе и какао",
+    "volume_ml": null,
+    "price_rub": 260,
+    "note": "200 мл",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "also": "yandex 2026-12-02",
+    "status_of_data": "подтверждено"
+   }
+  ],
+  "cider_mead_other": [
+   {
+    "name": "DaDa",
+    "category": "сидр",
+    "price_rub": null,
+    "note": "в карте указана марка «в ассортименте», цена неизвестна",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "status_of_data": "подтверждено наличие марки"
+   },
+   {
+    "name": "Brodilka",
+    "category": "сидр",
+    "price_rub": null,
+    "note": "в карте указана марка «в ассортименте», цена неизвестна",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "status_of_data": "подтверждено наличие марки"
+   },
+   {
+    "name": "Степь и ветер",
+    "category": "мид, меломель",
+    "price_rub": null,
+    "note": "в карте указана марка «в ассортименте», цена неизвестна",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "status_of_data": "подтверждено наличие марки"
+   },
+   {
+    "name": "Меда Сибири",
+    "category": "мид, меломель",
+    "price_rub": null,
+    "note": "в карте указана марка «в ассортименте», цена неизвестна",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "status_of_data": "подтверждено наличие марки"
+   },
+   {
+    "name": "Zero Point",
+    "category": "пиво б/а",
+    "price_rub": null,
+    "note": "в карте указана марка «в ассортименте», цена неизвестна",
+    "source": "bar_menu",
+    "date": "2026-09",
+    "status_of_data": "подтверждено наличие марки"
+   }
+  ]
+ },
+ "food": [
+  {
+   "name": "Чипсы крафтовые",
+   "category": "К первой кружке",
+   "portion_g": "50",
+   "price_rub": 150,
+   "site_text_menu_price_rub": 150,
+   "composition": null,
+   "look": "гора тонких треугольных лепёшек в тёмной керамической миске",
+   "hit": false,
+   "image": "menu-photos/dishes/чипсы-крафтовые.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Чечил копчёный / сливочный",
+   "category": "К первой кружке",
+   "portion_g": "50",
+   "price_rub": 170,
+   "site_text_menu_price_rub": 170,
+   "composition": null,
+   "look": "сырная соломка на маленьком деревянном лотке",
+   "hit": false,
+   "image": "menu-photos/dishes/чечил-на-выбор-копчёный-сливочный.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Рыбка к пиву: лосось / минтай / кальмар",
+   "category": "К первой кружке",
+   "portion_g": "30",
+   "price_rub": 180,
+   "site_text_menu_price_rub": 180,
+   "composition": null,
+   "look": "полоски на маленьком деревянном лотке",
+   "hit": false,
+   "image": "menu-photos/dishes/рыбка-к-пиву-на-выбор-лосось-минтай-кальмар.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Ассорти орехов",
+   "category": "К первой кружке",
+   "portion_g": "70",
+   "price_rub": 280,
+   "site_text_menu_price_rub": 280,
+   "composition": "копчёный арахис, пикантный миндаль, солёный кешью",
+   "look": "жестяное ведёрко с фирменной бумагой GUSI",
+   "hit": false,
+   "image": "menu-photos/dishes/ассорти-орехов.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Джерки копчёные",
+   "category": "К первой кружке",
+   "portion_g": "40",
+   "price_rub": 470,
+   "site_text_menu_price_rub": 470,
+   "composition": "сырокопчёная говядина",
+   "look": "тёмные слайсы на длинной узкой доске",
+   "hit": false,
+   "image": "menu-photos/dishes/джерки-копчёные.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Селёдочка к водочке",
+   "category": "Закуски холодные",
+   "portion_g": "100/120/10",
+   "price_rub": 390,
+   "site_text_menu_price_rub": 390,
+   "composition": "печёный картофель, красный лук, лимонный дрессинг",
+   "look": "кружком на белой тарелке, лук в центре",
+   "hit": false,
+   "image": "menu-photos/dishes/селёдочка-к-водочке.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Сыры к пиву",
+   "category": "Закуски холодные",
+   "portion_g": "80/25",
+   "price_rub": 470,
+   "site_text_menu_price_rub": 470,
+   "composition": "сливочный, копчёный, хрустящий, оливки, маслины, копчёный арахис",
+   "look": "длинный узкий деревянный лоток",
+   "hit": false,
+   "image": "menu-photos/dishes/сыры-к-пиву.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Свиная шея копчёная с дымком",
+   "category": "Закуски холодные",
+   "portion_g": "70/40/20",
+   "price_rub": 490,
+   "site_text_menu_price_rub": 490,
+   "composition": "чиабатта, маринованные огурцы, горчица",
+   "look": "розовые ломтики на светлой тарелке",
+   "hit": false,
+   "image": "menu-photos/dishes/свиная-шея-копчёная-с-дымком.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Строганина из кеты",
+   "category": "Закуски холодные",
+   "portion_g": "90/60/30",
+   "price_rub": 590,
+   "site_text_menu_price_rub": null,
+   "composition": "лук, лимонный дрессинг",
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Дары моря",
+   "category": "Закуски холодные",
+   "portion_g": "90/80",
+   "price_rub": 640,
+   "site_text_menu_price_rub": 640,
+   "composition": "лосось, минтай, щупальца кальмара, овощные стики, чипсы, оливки",
+   "look": "деревянная доска с бортиком",
+   "hit": false,
+   "image": "menu-photos/dishes/дары-моря.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Закуска к водке",
+   "category": "Закуски холодные",
+   "portion_g": "270/40/20",
+   "price_rub": 690,
+   "site_text_menu_price_rub": null,
+   "composition": "копчёная грудинка, солёные грузди, квашеная капуста, маринованные огурцы и патиссоны, чиабатта, зелень, горчица",
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Тартар из говядины",
+   "category": "Закуски холодные",
+   "portion_g": "100/70",
+   "price_rub": 720,
+   "site_text_menu_price_rub": 720,
+   "composition": "чиабатта, маринованные огурцы, красный лук, каперсы",
+   "look": "тарелка с ломтиками чиабатты и лимоном",
+   "hit": true,
+   "image": "menu-photos/dishes/тартар-из-говядины.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Ростбиф маринованный",
+   "category": "Закуски холодные",
+   "portion_g": "75/80/40",
+   "price_rub": 740,
+   "site_text_menu_price_rub": 740,
+   "composition": "чиабатта, маринованный лук, горчичный соус",
+   "look": "белая тарелка, соус в чёрной плошке",
+   "hit": false,
+   "image": "menu-photos/dishes/ростбиф-маринованный.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Сет фирменных копчёностей",
+   "category": "Закуски холодные",
+   "portion_g": "160/40",
+   "price_rub": 1090,
+   "site_text_menu_price_rub": 1090,
+   "composition": "свиная шея, телятина, утка, оливки, маслины, вяленые томаты",
+   "look": "бирюзовая тарелка",
+   "hit": false,
+   "image": "menu-photos/dishes/сет-фирменных-копчёностей.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Брецель",
+   "category": "Закуски горячие",
+   "portion_g": "70/40",
+   "price_rub": 280,
+   "site_text_menu_price_rub": null,
+   "composition": "копчёное масло",
+   "look": "крупный крендель с солью на доске с бумагой GUSI, красная плошка",
+   "hit": true,
+   "image": "menu-photos/glassware/brecel.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Картофель фри",
+   "category": "Закуски горячие",
+   "portion_g": "120/40",
+   "price_rub": 310,
+   "site_text_menu_price_rub": 290,
+   "composition": "кетчуп",
+   "look": "сетчатая корзинка с бумагой на доске",
+   "hit": false,
+   "image": "menu-photos/dishes/картофель-фри.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Гренки чесночные",
+   "category": "Закуски горячие",
+   "portion_g": "140/80",
+   "price_rub": 320,
+   "site_text_menu_price_rub": 320,
+   "composition": "бородинский хлеб своей пекарни, соусы",
+   "look": "тёмные брусочки, сложенные срубом, две красные плошки",
+   "hit": false,
+   "image": "menu-photos/dishes/гренки-чесночные.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Наггетсы",
+   "category": "Закуски горячие",
+   "portion_g": "130/40",
+   "price_rub": 340,
+   "site_text_menu_price_rub": 320,
+   "composition": "соус тартар",
+   "look": "доска, красная плошка",
+   "hit": false,
+   "image": "menu-photos/dishes/наггетсы.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Жульен",
+   "category": "Закуски горячие",
+   "portion_g": "180",
+   "price_rub": 340,
+   "site_text_menu_price_rub": null,
+   "composition": "цыплёнок и грибы",
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Мини-чебуреки",
+   "category": "Закуски горячие",
+   "portion_g": "3 шт/80",
+   "price_rub": 370,
+   "site_text_menu_price_rub": 350,
+   "composition": "соусы грузинский и тартар",
+   "look": "белый эмалированный лоток с синим краем",
+   "hit": false,
+   "image": "menu-photos/dishes/мини-чебуреки.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Сырные кубики",
+   "category": "Закуски горячие",
+   "portion_g": "140/40",
+   "price_rub": 390,
+   "site_text_menu_price_rub": 390,
+   "composition": "соус тартар",
+   "look": "доска, красная плошка",
+   "hit": false,
+   "image": "menu-photos/dishes/сырные-кубики.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Сырные шарики с халапеньо",
+   "category": "Закуски горячие",
+   "portion_g": "130/40",
+   "price_rub": 410,
+   "site_text_menu_price_rub": 390,
+   "composition": "сметана",
+   "look": "сетчатая корзинка на доске",
+   "hit": false,
+   "image": "menu-photos/dishes/сырные-шарики-с-халапеньо.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Хрустящие баклажаны",
+   "category": "Закуски горячие",
+   "portion_g": "140",
+   "price_rub": 440,
+   "site_text_menu_price_rub": 420,
+   "composition": "азиатский соус, чили, кинза",
+   "look": "серая керамическая миска",
+   "hit": false,
+   "image": "menu-photos/dishes/хрустящие-баклажаны.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Крабовые пончики",
+   "category": "Закуски горячие",
+   "portion_g": "150/40",
+   "price_rub": 440,
+   "site_text_menu_price_rub": null,
+   "composition": "снежный краб и кальмар, соус тартар",
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Хрустящие кальмары",
+   "category": "Закуски горячие",
+   "portion_g": "150",
+   "price_rub": 510,
+   "site_text_menu_price_rub": 490,
+   "composition": "азиатский соус, чили, кинза",
+   "look": "серая тарелка",
+   "hit": false,
+   "image": "menu-photos/dishes/хрустящие-кальмары.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Хрустящие крылья",
+   "category": "Закуски горячие",
+   "portion_g": "290/80",
+   "price_rub": 540,
+   "site_text_menu_price_rub": 520,
+   "composition": "соусы BBQ и тартар",
+   "look": "доска, две красные плошки",
+   "hit": false,
+   "image": "menu-photos/dishes/хрустящие-крылья.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Фиш & чипс",
+   "category": "Закуски горячие",
+   "portion_g": "150/100/80",
+   "price_rub": 590,
+   "site_text_menu_price_rub": 580,
+   "composition": "белая рыба в пивном кляре, фри, кетчуп, тартар",
+   "look": "доска, фри в медной сетчатой корзинке",
+   "hit": false,
+   "image": "menu-photos/dishes/фиш-чипс.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Poutine",
+   "category": "Закуски горячие",
+   "portion_g": "290",
+   "price_rub": 590,
+   "site_text_menu_price_rub": 590,
+   "composition": "с цыплёнком или рёберным мясом",
+   "look": "миска: картофель фри под сырным соусом",
+   "hit": true,
+   "image": "menu-photos/dishes/poutine.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Креветки васаби",
+   "category": "Закуски горячие",
+   "portion_g": "370",
+   "price_rub": 690,
+   "site_text_menu_price_rub": null,
+   "composition": "в кляре",
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Греческий с маслинами каламати",
+   "category": "Салаты",
+   "portion_g": "200",
+   "price_rub": 480,
+   "site_text_menu_price_rub": 470,
+   "composition": "крем-чиз, овощи, микс салатов, красный лук, лимонная заправка",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/греческий-с-маслинами-каламати.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "С хрустящими баклажанами",
+   "category": "Салаты",
+   "portion_g": "215",
+   "price_rub": 540,
+   "site_text_menu_price_rub": 520,
+   "composition": "крем-чиз, рукола, микс салатов, кешью",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/с-хрустящими-баклажанами.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "С копчёной свиной шеей",
+   "category": "Салаты",
+   "portion_g": "260",
+   "price_rub": 590,
+   "site_text_menu_price_rub": null,
+   "composition": "жареный картофель, маринованные огурцы, микс салатов, горчичный соус",
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Цезарь с цыплёнком",
+   "category": "Салаты",
+   "portion_g": "210",
+   "price_rub": 590,
+   "site_text_menu_price_rub": 590,
+   "composition": "пармезан, черри, сухарики, соус цезарь",
+   "look": "бирюзовая миска",
+   "hit": false,
+   "image": "menu-photos/dishes/цезарь-с-цыплёнком.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Цезарь с креветками",
+   "category": "Салаты",
+   "portion_g": "220",
+   "price_rub": 690,
+   "site_text_menu_price_rub": 670,
+   "composition": "пармезан, черри, сухарики, соус цезарь",
+   "look": "бирюзовая миска",
+   "hit": false,
+   "image": "menu-photos/dishes/цезарь-с-креветками.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "С ростбифом",
+   "category": "Салаты",
+   "portion_g": "140",
+   "price_rub": 670,
+   "site_text_menu_price_rub": 650,
+   "composition": "вяленые томаты, пармезан, горчичная заправка",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/с-ростбифом.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "С копчёной уткой",
+   "category": "Салаты",
+   "portion_g": "170",
+   "price_rub": 690,
+   "site_text_menu_price_rub": null,
+   "composition": "голубой сыр, груша, рукола, миндаль, брусничный дрессинг",
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Стейк-салат",
+   "category": "Салаты",
+   "portion_g": "180",
+   "price_rub": 720,
+   "site_text_menu_price_rub": null,
+   "composition": "говядина, микс салатов, овощи гриль, шампиньоны",
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Куриный бульон",
+   "category": "Супы",
+   "portion_g": "250/50/50",
+   "price_rub": 340,
+   "site_text_menu_price_rub": 340,
+   "composition": "яйцо, острые сырные гренки",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/куриный-бульон.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Суп-крем грибной",
+   "category": "Супы",
+   "portion_g": "320/5",
+   "price_rub": 450,
+   "site_text_menu_price_rub": 450,
+   "composition": "сухарики",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/суп-крем-грибной.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Солянка мясная",
+   "category": "Супы",
+   "portion_g": "300/40/40",
+   "price_rub": 590,
+   "site_text_menu_price_rub": 590,
+   "composition": "чиабатта, сметана",
+   "look": "красная чугунная кастрюлька на доске",
+   "hit": false,
+   "image": "menu-photos/dishes/солянка-мясная.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Суп том-ям с креветками",
+   "category": "Супы",
+   "portion_g": "380/120/15",
+   "price_rub": 710,
+   "site_text_menu_price_rub": 710,
+   "composition": "рис, лайм",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/суп-том-ям-с-креветками.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Борщ «Ваще огонь»",
+   "category": "Супы",
+   "portion_g": "520/100/170/60",
+   "price_rub": 740,
+   "site_text_menu_price_rub": 740,
+   "composition": "рёбра, сало, хлеб, маринованные огурцы, чеснок, зелень, сметана, горчица; рюмка «Хреновухи»",
+   "look": "красная кастрюлька с торчащим ребром на большой доске; рюмка накрыта огурчиком",
+   "hit": true,
+   "image": "menu-photos/dishes/борщ-ваще-огонь.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Шашлык из цыплёнка",
+   "category": "Гриль",
+   "portion_g": "150/90/40",
+   "price_rub": 620,
+   "site_text_menu_price_rub": 620,
+   "composition": "капустный салат, маринованный лук, лаваш, грузинский соус",
+   "look": "шампур на доске",
+   "hit": false,
+   "image": "menu-photos/dishes/шашлык-из-цыплёнка.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Кальмар гриль",
+   "category": "Гриль",
+   "portion_g": "120/50/40",
+   "price_rub": 640,
+   "site_text_menu_price_rub": 640,
+   "composition": "лимон, черри, тартар",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/кальмар-гриль.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Шашлык из свинины",
+   "category": "Гриль",
+   "portion_g": "150/90/40",
+   "price_rub": 680,
+   "site_text_menu_price_rub": 680,
+   "composition": "капустный салат, маринованный лук, лаваш, грузинский соус",
+   "look": "шампур на доске",
+   "hit": false,
+   "image": "menu-photos/dishes/шашлык-из-свинины.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Индейка стейк",
+   "category": "Гриль",
+   "portion_g": "160/150/40",
+   "price_rub": 710,
+   "site_text_menu_price_rub": 710,
+   "composition": "печёный картофель, овощи, BBQ",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/индейка-стейк.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Цыплёнок Big Boss",
+   "category": "Гриль",
+   "portion_g": "300/150/40",
+   "price_rub": 770,
+   "site_text_menu_price_rub": 770,
+   "composition": "печёный картофель, овощи, грузинский соус",
+   "look": null,
+   "hit": true,
+   "image": "menu-photos/dishes/цыплёнок-big-boss.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Фирменный бифштекс GUSI",
+   "category": "Гриль",
+   "portion_g": "130/120/50/50",
+   "price_rub": 780,
+   "site_text_menu_price_rub": 780,
+   "composition": "картофельное пюре, яйцо пашот, овощи",
+   "look": "бирюзовая миска, яйцо сверху",
+   "hit": false,
+   "image": "menu-photos/dishes/фирменный-бифштекс-gusi.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Стейк из копчёной шеи",
+   "category": "Гриль",
+   "portion_g": "170/120/40",
+   "price_rub": 910,
+   "site_text_menu_price_rub": 910,
+   "composition": "печёный картофель, овощи, BBQ",
+   "look": "подаётся с дымком",
+   "hit": false,
+   "image": "menu-photos/dishes/стейк-из-копчёной-шеи.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Стейк из форели",
+   "category": "Гриль",
+   "portion_g": "100/50/40",
+   "price_rub": 910,
+   "site_text_menu_price_rub": 910,
+   "composition": "лимон, черри, тартар",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/стейк-из-форели.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Стейк денвер",
+   "category": "Гриль",
+   "portion_g": "120/120/40",
+   "price_rub": 990,
+   "site_text_menu_price_rub": 990,
+   "composition": "печёный картофель, вешенки с луком, брусничный соус",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/стейк-денвер.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Стейк филе-миньон",
+   "category": "Гриль",
+   "portion_g": "150*/80/40",
+   "price_rub": 1490,
+   "site_text_menu_price_rub": 1490,
+   "composition": "печёный картофель, перечный соус; вес зависит от прожарки",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/стейк-филе-миньон.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Чиабатта своей пекарни с копчёным маслом",
+   "category": "Гриль",
+   "portion_g": null,
+   "price_rub": 160,
+   "site_text_menu_price_rub": 160,
+   "composition": "белая / луковая / пивная",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/чиабатта-от-нашей-пекарни-с-копчёным-маслом.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Колбаски на шампуре",
+   "category": "Колбаски",
+   "portion_g": "130/90/40",
+   "price_rub": 620,
+   "site_text_menu_price_rub": 620,
+   "composition": "свинина, цыплёнок, капустный салат, лаваш, грузинский соус",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/колбаски-на-шампуре.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Мини-колбаски копчёные в перечном соусе",
+   "category": "Колбаски",
+   "portion_g": "130/170",
+   "price_rub": 690,
+   "site_text_menu_price_rub": 690,
+   "composition": "свинина, цыплёнок, пюре, вешенки с луком",
+   "look": "чугунная сковородка на деревянной подставке",
+   "hit": true,
+   "image": "menu-photos/dishes/мини-колбаски-копчёные-в-перечном-соусе.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Мини-колбаски по-кавказски",
+   "category": "Колбаски",
+   "portion_g": "130/160",
+   "price_rub": 690,
+   "site_text_menu_price_rub": 690,
+   "composition": "свинина, цыплёнок, картофель, соус чкмерули, черри, кинза",
+   "look": "чугунная сковородка",
+   "hit": true,
+   "image": "menu-photos/dishes/мини-колбаски-по-кавказски.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Колбаски мюнхенские",
+   "category": "Колбаски",
+   "portion_g": "160/160/40",
+   "price_rub": 740,
+   "site_text_menu_price_rub": 740,
+   "composition": "свинина, цыплёнок, тушёная капуста, пюре, бургерный соус",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/колбаски-мюнхенские.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Колбаска фирменная",
+   "category": "Колбаски",
+   "portion_g": "180/160/40",
+   "price_rub": 740,
+   "site_text_menu_price_rub": 740,
+   "composition": "индейка, сыр, тушёная капуста, пюре, бургерный соус",
+   "look": "закручена спиралью",
+   "hit": false,
+   "image": "menu-photos/dishes/колбаска-фирменная.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Рёбра медовые перцы",
+   "category": "Рёбра",
+   "portion_g": "320/100",
+   "price_rub": 910,
+   "site_text_menu_price_rub": 910,
+   "composition": "коул-слоу",
+   "look": "металлический поднос с бумагой GUSI",
+   "hit": false,
+   "image": "menu-photos/dishes/рёбра-медовые-перцы.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Рёбра BBQ",
+   "category": "Рёбра",
+   "portion_g": "320/100",
+   "price_rub": 910,
+   "site_text_menu_price_rub": 910,
+   "composition": "коул-слоу",
+   "look": "металлический поднос",
+   "hit": false,
+   "image": "menu-photos/dishes/рёбра-bbq.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Рёбра вишнёвые",
+   "category": "Рёбра",
+   "portion_g": "320/100",
+   "price_rub": 910,
+   "site_text_menu_price_rub": 910,
+   "composition": "коул-слоу",
+   "look": "металлический поднос",
+   "hit": false,
+   "image": "menu-photos/dishes/рёбра-вишнёвые.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Рёбра сыр и читос",
+   "category": "Рёбра",
+   "portion_g": "320/100",
+   "price_rub": 910,
+   "site_text_menu_price_rub": 910,
+   "composition": "коул-слоу",
+   "look": "металлический поднос, жёлтый сырный соус и читос сверху",
+   "hit": false,
+   "image": "menu-photos/dishes/рёбра-сыр-и-читос.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Ассорти рёбрышек",
+   "category": "Рёбра",
+   "portion_g": "600/100",
+   "price_rub": 1650,
+   "site_text_menu_price_rub": 1650,
+   "composition": "медовые перцы, BBQ, сыр и читос, коул-слоу",
+   "look": "длинная доска",
+   "hit": false,
+   "image": "menu-photos/dishes/ассорти-рёбрышек.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Мясо по-французски",
+   "category": "Горячие блюда",
+   "portion_g": "330",
+   "price_rub": 480,
+   "site_text_menu_price_rub": 480,
+   "composition": "свинина, картофель, сыр, лук, сливочный соус",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/мясо-по-французски.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Борисыч",
+   "category": "Горячие блюда",
+   "portion_g": "300/20",
+   "price_rub": 540,
+   "site_text_menu_price_rub": 540,
+   "composition": "жареный картофель, копчёная грудинка, вешенки с луком, маринованные огурцы",
+   "look": "чугунная сковородка",
+   "hit": false,
+   "image": "menu-photos/dishes/борисыч.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Цыплёнок с булгуром",
+   "category": "Горячие блюда",
+   "portion_g": "200/120",
+   "price_rub": 570,
+   "site_text_menu_price_rub": 570,
+   "composition": "сливочный соус с карри, перец, грибы",
+   "look": "чугунная сковородка",
+   "hit": false,
+   "image": "menu-photos/dishes/цыплёнок-с-булгуром.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Копчёное рёберное мясо",
+   "category": "Горячие блюда",
+   "portion_g": "120/165",
+   "price_rub": 590,
+   "site_text_menu_price_rub": 590,
+   "composition": "пюре, овощи, лук фри",
+   "look": null,
+   "hit": true,
+   "image": "menu-photos/dishes/копчёное-рёберное-мясо.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Котлеты из щуки",
+   "category": "Горячие блюда",
+   "portion_g": "120/140",
+   "price_rub": 640,
+   "site_text_menu_price_rub": 640,
+   "composition": "пюре, черри",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/котлеты-из-щуки.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Паста с цыплёнком и грибами",
+   "category": "Горячие блюда",
+   "portion_g": "290",
+   "price_rub": 640,
+   "site_text_menu_price_rub": 640,
+   "composition": "сливочный соус, черри, пармезан",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/паста-с-цыплёнком-и-грибами.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Паста том-ям с креветками",
+   "category": "Горячие блюда",
+   "portion_g": "290",
+   "price_rub": 720,
+   "site_text_menu_price_rub": 720,
+   "composition": "шампиньоны, черри, кинза, арахис",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/паста-том-ям-с-креветками.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Паста мясная",
+   "category": "Горячие блюда",
+   "portion_g": "290",
+   "price_rub": 760,
+   "site_text_menu_price_rub": 760,
+   "composition": "говядина, цыплёнок, бекон, шампиньоны, перечный соус",
+   "look": null,
+   "hit": false,
+   "image": "menu-photos/dishes/паста-мясная.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Говядина на сковородке",
+   "category": "Горячие блюда",
+   "portion_g": "210/30",
+   "price_rub": 790,
+   "site_text_menu_price_rub": 790,
+   "composition": "фасоль, томаты, перец, лук, грузинский соус, кинза, лаваш",
+   "look": "чугунная сковородка",
+   "hit": false,
+   "image": "menu-photos/dishes/говядина-на-сковородке.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Бургер с рёберным мясом",
+   "category": "Бургеры",
+   "portion_g": "280",
+   "price_rub": 730,
+   "site_text_menu_price_rub": 730,
+   "composition": "коул-слоу, чеддер, халапеньо, BBQ",
+   "look": "деревянная доска",
+   "hit": true,
+   "image": "menu-photos/dishes/бургер-с-рёберным-мясом.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Gus'Burger",
+   "category": "Бургеры",
+   "portion_g": "300",
+   "price_rub": 790,
+   "site_text_menu_price_rub": 790,
+   "composition": "говяжья котлета, бекон, чеддер, томаты, карамелизированный лук, огуречный салат, горчичный соус",
+   "look": "деревянная доска",
+   "hit": false,
+   "image": "menu-photos/dishes/gus-burger.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Сет холодных закусок",
+   "category": "На компанию",
+   "portion_g": "360/40",
+   "price_rub": 1990,
+   "site_text_menu_price_rub": 1990,
+   "composition": "сыры, джерки, рыбка, чипсы, орехи, оливки, соус",
+   "look": "большая доска, орехи в ведёрке",
+   "hit": false,
+   "image": "menu-photos/dishes/сет-холодных-закусок.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Beerboard фри стайл",
+   "category": "На компанию",
+   "portion_g": "450/80",
+   "price_rub": 720,
+   "site_text_menu_price_rub": 720,
+   "composition": "гренки, сырные кубики, фри, лук фри, соусы",
+   "look": "доска: сруб гренок, фри в корзинке, красные плошки",
+   "hit": false,
+   "image": "menu-photos/dishes/beerboard-фри-стайл.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Рулька по-баварски",
+   "category": "На компанию",
+   "portion_g": "1 шт/240/40",
+   "price_rub": 1200,
+   "site_text_menu_price_rub": 1200,
+   "composition": "пивная глазурь, картофель, квашеная капуста, маринованные огурцы, горчица",
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Beerboard софт стайл",
+   "category": "На компанию",
+   "portion_g": "540/110",
+   "price_rub": 1550,
+   "site_text_menu_price_rub": 1550,
+   "composition": "крабовые пончики, кальмары, сырные кубики, сырные шарики с халапеньо, соусы",
+   "look": "доска",
+   "hit": false,
+   "image": "menu-photos/dishes/beerboard-софт-стайл.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Beerboard хард стайл",
+   "category": "На компанию",
+   "portion_g": "710/120",
+   "price_rub": 1550,
+   "site_text_menu_price_rub": 1550,
+   "composition": "наггетсы, сырные шарики, гренки, сырные кубики, фри, лук фри, соусы",
+   "look": "доска",
+   "hit": false,
+   "image": "menu-photos/dishes/beerboard-хард-стайл.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Friendsboard стайл",
+   "category": "На компанию",
+   "portion_g": "1140/120",
+   "price_rub": 2200,
+   "site_text_menu_price_rub": 2200,
+   "composition": "гренки, сырные кубики, фри, наггетсы, сырные шарики, мини-чебуреки, крылья, соусы",
+   "look": "длинная доска",
+   "hit": false,
+   "image": "menu-photos/dishes/friendsboard-стайл.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Расколбас",
+   "category": "На компанию",
+   "portion_g": "570/190/120",
+   "price_rub": 2600,
+   "site_text_menu_price_rub": 2600,
+   "composition": "четыре вида колбасок, картофель, капустный салат, овощи, соусы",
+   "look": "большая доска",
+   "hit": false,
+   "image": "menu-photos/dishes/расколбас.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Разминка пивовара",
+   "category": "На компанию",
+   "portion_g": "590/190/120",
+   "price_rub": 2790,
+   "site_text_menu_price_rub": 2790,
+   "composition": "шашлыки из свинины и цыплёнка, колбаски, индейка, картофель, овощи, соусы",
+   "look": "большая доска с шампурами",
+   "hit": false,
+   "image": "menu-photos/dishes/разминка-пивовара.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Мечта пивовара",
+   "category": "На компанию",
+   "portion_g": "1020/190/120",
+   "price_rub": 4350,
+   "site_text_menu_price_rub": 4350,
+   "composition": "все колбаски, индейка, стейк из копчёной шеи, свиной шашлык, картофель, овощи, соусы",
+   "look": "самая большая доска",
+   "hit": false,
+   "image": "menu-photos/dishes/мечта-пивовара.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Пюре картофельное",
+   "category": "Гарниры",
+   "portion_g": "120",
+   "price_rub": 190,
+   "site_text_menu_price_rub": null,
+   "composition": null,
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Булгур",
+   "category": "Гарниры",
+   "portion_g": "120",
+   "price_rub": 190,
+   "site_text_menu_price_rub": null,
+   "composition": null,
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Капуста тушёная",
+   "category": "Гарниры",
+   "portion_g": "120",
+   "price_rub": 190,
+   "site_text_menu_price_rub": null,
+   "composition": null,
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Печёный картофель",
+   "category": "Гарниры",
+   "portion_g": "120",
+   "price_rub": 220,
+   "site_text_menu_price_rub": null,
+   "composition": null,
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Картофель фри (гарнир)",
+   "category": "Гарниры",
+   "portion_g": "120",
+   "price_rub": 260,
+   "site_text_menu_price_rub": null,
+   "composition": null,
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Овощи гриль",
+   "category": "Гарниры",
+   "portion_g": "205",
+   "price_rub": 390,
+   "site_text_menu_price_rub": null,
+   "composition": null,
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Ж*па гуся",
+   "category": "Десерты",
+   "portion_g": "100/15/50",
+   "price_rub": 440,
+   "site_text_menu_price_rub": null,
+   "composition": "ванильная панна-котта, бисквит, шарик пломбира",
+   "look": "белая панна-котта в форме гусиной гузки на зелёной «траве», тёмная тарелка",
+   "hit": true,
+   "image": "menu-photos/glassware/zhpa-gusya.jpg",
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Чизкейк классический",
+   "category": "Десерты",
+   "portion_g": "120/20",
+   "price_rub": 440,
+   "site_text_menu_price_rub": null,
+   "composition": "шоколадный топпинг",
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Шоколадный фондан",
+   "category": "Десерты",
+   "portion_g": "80/50",
+   "price_rub": 450,
+   "site_text_menu_price_rub": null,
+   "composition": "шарик пломбира",
+   "look": null,
+   "hit": true,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Штрудель яблочный",
+   "category": "Десерты",
+   "portion_g": "130/50/10",
+   "price_rub": 480,
+   "site_text_menu_price_rub": null,
+   "composition": "шарик пломбира, карамельный топпинг",
+   "look": null,
+   "hit": false,
+   "image": null,
+   "source": "kitchen_menu",
+   "date": "2026-10",
+   "also": "yandex 2026-12-02",
+   "status_of_data": "подтверждено"
+  }
+ ],
+ "business_lunch": {
+  "hours": "будни 12:00–17:00",
+  "beer": {
+   "volume_ml": 400,
+   "price_rub": 180,
+   "choices": [
+    "BEERATHLON",
+    "MAIN ROAD",
+    "CLEAR SKY",
+    "ZENTRALE STRAẞE",
+    "BLACK ISLAND"
+   ]
+  },
+  "examples": [
+   "борщ с рёбрами 450 ₽",
+   "суп куриный с лапшой 180 ₽",
+   "бифштекс из говядины 380 ₽",
+   "шницель из свинины 290 ₽",
+   "наполеон 95 ₽"
+  ],
+  "source": "lunch_menu",
+  "date": "2026-11"
+ },
+ "glassware": [
+  {
+   "name": "Гранёная кружка с ручкой",
+   "shape": "толстостенная баварская, круглые выпуклые грани, петлеобразная ручка, гладкий край; на части кружек красный щит G и надпись GUSI",
+   "volume_ml": null,
+   "volume_assumption": "500 или 1000 мл: пиво подают именно в этих объёмах, размер кружек на фото не подписан",
+   "evidence": "фото Untappd из GUSI в Академе 2026-10-19, 2026-10-31, 2026-12-02; фото владельца на Яндекс Картах",
+   "images": [
+    "menu-photos/glassware/untappd-stone-bridge-kruzhka-2026-12-02.jpg",
+    "menu-photos/glassware/kruzhka-gusi-krany.jpg",
+    "menu-photos/glassware/kruzhka-granenaya-0.5.jpg"
+   ]
+  },
+  {
+   "name": "Высокий бокал-пинта без ручки",
+   "shape": "расширяется кверху, плавная талия внизу, толстое дно",
+   "volume_ml": null,
+   "volume_assumption": "вероятно 500 мл",
+   "evidence": "фото Untappd из GUSI в Академе 2026-10-19 и 2026-12-01; фото официанта на Яндекс Картах",
+   "images": [
+    "menu-photos/glassware/untappd-clear-sky-2026-10-19.jpg",
+    "menu-photos/glassware/untappd-main-road-2026-12-01.jpg",
+    "menu-photos/glassware/bokal-gusi-oficiant.jpg"
+   ]
+  },
+  {
+   "name": "Дегустационные бокалы на доске",
+   "shape": "пять пузатых бокальчиков-снифтеров на короткой ножке в деревянной доске с отверстиями, у гнёзд выжжены номера",
+   "volume_ml": 100,
+   "volume_assumption": "100 мл — налив по меню, полный объём стекла неизвестен",
+   "evidence": "меню 2026-09; фото Untappd 2026-09-12; Яндекс Карты",
+   "images": [
+    "menu-photos/glassware/doska-pivnaya-degustaciya-5.jpg",
+    "menu-photos/glassware/untappd-zentrale-taster-2026-09-12.jpg"
+   ]
+  },
+  {
+   "name": "Рюмки для настоек на доске",
+   "shape": "невысокие стопки в длинной светлой доске-весле с выжженным щитом и надписью GUSI в Академе; наборы 4 или 8",
+   "volume_ml": 40,
+   "evidence": "меню 2026-09; Яндекс Карты",
+   "images": [
+    "menu-photos/glassware/doska-nastoek-gusi-v-akademe.jpg",
+    "menu-photos/glassware/doska-nastoek-8.jpg"
+   ]
+  },
+  {
+   "name": "Прозрачная бутылка с деревянной пробкой и резной рокс",
+   "shape": "подача или подарочная бутылка настойки; рокс с резным узором",
+   "volume_ml": null,
+   "evidence": "фото на Яндекс Картах",
+   "images": [
+    "menu-photos/glassware/nastoika-butylka-rox.jpg"
+   ]
+  },
+  {
+   "name": "Бокал теку",
+   "shape": "угловатая чаша на высокой тонкой ножке",
+   "volume_ml": null,
+   "evidence": "рекламное фото сауэра на Яндекс Картах; подают ли так в зале, неизвестно",
+   "images": [
+    "menu-photos/glassware/teku-butylka-wild-beach.jpg"
+   ]
+  },
+  {
+   "name": "Банка",
+   "shape": "алюминиевая, чёрная крышка и верх",
+   "volume_ml": 450,
+   "evidence": "таплист, фото холодильника на Яндекс Картах",
+   "images": [
+    "menu-photos/glassware/holodilnik-banki.jpg"
+   ]
+  },
+  {
+   "name": "Подставка под бокал",
+   "shape": "круглая картонная: красный щит G в центре, кольцо красных щитков по кругу, чёрная косая штриховка по краю; есть и красная с белым щитом",
+   "volume_ml": null,
+   "evidence": "фото Untappd из GUSI в Академе 2026-10-19 и 2026-12-01",
+   "images": [
+    "menu-photos/glassware/untappd-main-road-2026-12-01.jpg",
+    "menu-photos/labels/big-rock.webp"
+   ]
+  }
+ ],
+ "features": [
+  {
+   "name": "Название",
+   "text": "Башни Технопарка в народе зовут «гусями», отсюда ресторан. Логотип: красный щит с буквой G.",
+   "source": "site",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Фраза «Пьём пиво Гуси»",
+   "text": "Красный деревянный гусь на колёсиках с этой надписью стоит на стойке и столах (фото владельца). Готовый реквизит.",
+   "source": "site_menu",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Пивной понедельник",
+   "text": "Пять базовых сортов по 200 ₽ за 0,5 л.",
+   "source": "bar_menu",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Настойчивый вторник",
+   "text": "Фирменные настойки −20%.",
+   "source": "bar_menu",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Среда, день гриля",
+   "text": "Блюда гриля −20%.",
+   "source": "kitchen_menu",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Четверг, день друзей",
+   "text": "Блюда «На компанию» −20%.",
+   "source": "kitchen_menu",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "«Семь пятниц на неделе»",
+   "text": "Пиво GUSI с собой −20% ежедневно.",
+   "source": "site",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Воскресенье, семейный день",
+   "text": "Молочный коктейль детям в подарок.",
+   "source": "kitchen_menu",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "День именинника",
+   "text": "−10% на всё в любой день.",
+   "source": "kitchen_menu",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Карта гостя",
+   "text": "200 бонусов при регистрации; статусы «Любитель» 5%, «Постоянный гость» 10%, «Лучший друг» 15% (соответствие процентов статусам прочитано по порядку на странице).",
+   "source": "loyalty",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Craft Magic Night 2027",
+   "text": "Новогодний фестиваль 6 января 2027 на Николаева 12/2: 40 пивоварен, 100 сортов, безлимит.",
+   "source": "fest",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "СибКрафтФест",
+   "text": "Фестиваль команды GUSI, первый прошёл в 2015 году.",
+   "source": "ngs2024",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Первое пиво",
+   "text": "Чешский лагер «Золотой Гусь», 18 сентября 2014. На первом логотипе были два пьяных гуся.",
+   "source": "ngs2024",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Собственная пивоварня в зале",
+   "text": "Котлы видны за стеклянной перегородкой.",
+   "source": "site",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Шуточные названия",
+   "text": "«Ж*па гуся», борщ «Ваще огонь», «Расколбас», «Разминка пивовара», «Мечта пивовара», «Сибирский коллайдер», «Борисыч», «К первой кружке», ME GOOSTA.",
+   "source": "kitchen_menu",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Форма персонала на фото",
+   "text": "Чёрная футболка с вертикальной надписью GUSI на спине, красный фартук. Белая ушанка со щитом G видна на одном фото.",
+   "source": "yandex",
+   "status_of_data": "подтверждено"
+  },
+  {
+   "name": "Мерч на продажу",
+   "text": "Не подтверждён: каталога и цен не нашли.",
+   "source": null,
+   "status_of_data": "неизвестно"
+  }
+ ],
+ "discrepancies": [
+  "На Untappd в баре 2026-12-09 и 2026-12-21 отмечали ВЬЮГУ и SEVEN DAYS 27 в банках; в таплисте от 2026-12-07 их нет, цена неизвестна.",
+  "Сайт пивоварни показывает старую шестёрку (с DARK ISLAND и HIGH GRASS и без ZENTRALE STRAẞE). В актуальной карте первых двух нет.",
+  "Крепость и IBU на сайте пивоварни расходятся с картой; взяты карта и таплист. У BIG ROCK в карте IBU 12, на банке 14.",
+  "Цены текстового меню кухни на сайте местами на 10–20 ₽ ниже печатного; основной взята цена печатного меню, она совпала с Яндексом 2026-12-02."
+ ],
+ "unknown": [
+  "точный объём и модель кружек и бокалов",
+  "плотность CLEAR SKY, BLACK ISLAND, BEERATHLON и части банок (сайт пивоварни даёт 11% для CLEAR SKY, но его цифры по другим сортам устарели)",
+  "цены сидров и медовух других марок и пива Zero Point",
+  "внешний вид каждого коктейля и каждой настойки",
+  "состав настоек, кроме указанного в названии",
+  "мерч",
+  "что такое позиция «Gusi в Азии» за 200 ₽ в меню Яндекса",
+  "сколько кранов физически: в таплисте 9 напитков"
+ ]
+}

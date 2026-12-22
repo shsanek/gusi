@@ -1,0 +1,1738 @@
+{
+ "exterior/refs/esri-sputnik.png": {
+  "url": null,
+  "page": null,
+  "note": "Спутниковый снимок Esri World Imagery вокруг 54.8579, 83.1121. Склеен из тайлов",
+  "sha256": "1f700e6b117701266ea4e37253b0bdc35dd184da7b395abb44c798e26f48de94",
+  "bytes": 3271075
+ },
+ "exterior/refs/lj-popovskiy-bashni.jpg": {
+  "url": null,
+  "page": "https://d-popovskiy.livejournal.com/93099.html",
+  "note": "Башни Технопарка",
+  "sha256": "8db00fd7f47014202ff4b4bd3f6bf07667ddcbf94a47d20687f78ede99b090f0",
+  "bytes": 58369
+ },
+ "exterior/refs/lj-popovskiy-fonari-shary.jpg": {
+  "url": null,
+  "page": "https://d-popovskiy.livejournal.com/93099.html",
+  "note": "Фонари-шары у Технопарка",
+  "sha256": "89105eb5874bbd69812328a353d4a93de733d8b44e217fd3b35189ec84cc58db",
+  "bytes": 67686
+ },
+ "exterior/refs/lj-popovskiy-zima-perehod.jpg": {
+  "url": null,
+  "page": "https://d-popovskiy.livejournal.com/92114.html",
+  "note": "Зима, переход между башнями",
+  "sha256": "18588e9a733dc9b9323d376ddce2e0b5b3cfa0e5b16ba2e027149b4a55983cd8",
+  "bytes": 55984
+ },
+ "exterior/refs/ngs-2026-11-26-akadem-sneg-1.jpg": {
+  "url": null,
+  "page": "https://ngs.ru/text/autumn/2026/11/26/76790815/",
+  "note": "Академгородок в снегу, 26.11.2026",
+  "sha256": "b8b66ae7767691bc0e7eaffea65816edc0938fd10ab23adc49a38d46ff73bbe2",
+  "bytes": 196856
+ },
+ "exterior/refs/ngs-2026-11-26-akadem-sneg-2.jpg": {
+  "url": null,
+  "page": "https://ngs.ru/text/autumn/2026/11/26/76790815/",
+  "note": "Академгородок в снегу, 26.11.2026",
+  "sha256": "3f017f85bd1125c921acfacc75af9129e975c7bf558834ff6b5683a441e9fc4b",
+  "bytes": 226284
+ },
+ "exterior/refs/osm-plan.png": {
+  "url": null,
+  "page": "https://www.openstreetmap.org/#map=18/54.8579/83.1121",
+  "note": "План квартала OpenStreetMap",
+  "sha256": "3e27d92aaac6f98770787e26d6fc203febf22cab72bd4a9dd42ec81b61f16566",
+  "bytes": 355993
+ },
+ "exterior/refs/yandex-pano-2025-na-11-5.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/?ll=83.112100%2C54.857900&z=18&panorama%5Bpoint%5D=83.112300%2C54.858150&panorama%5Bdirection%5D=320%2C5&panorama%5Bspan%5D=110%2C60",
+  "note": "Панорама 2025: вид на Николаева, 11/5. Снимок экрана, направление на странице подобрать",
+  "sha256": "4101db864009bd1e70cfc4a4b5bfc9946f4e0e68bea3e71e2ccd75c7fca956d6",
+  "bytes": 125280
+ },
+ "exterior/refs/yandex-pano-2025-na-bashnyu-11.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/?ll=83.112100%2C54.857900&z=18",
+  "note": "Панорама 2025: вид на башню, Николаева, 11. Снимок экрана, направление на странице подобрать",
+  "sha256": "dc81f342c378343b151952f2a6105210b17e5f59b8043274e54861be8019797b",
+  "bytes": 142035
+ },
+ "exterior/refs/yandex-pano-2025-na-gusi.jpg": {
+  "url": null,
+  "page": "https://yandex.com/maps/65/novosibirsk/?ll=83.1124%2C54.8579&panorama%5Bpoint%5D=83.112330%2C54.858251&panorama%5Bdirection%5D=175%2C8&panorama%5Bspan%5D=110%2C60&panorama%5Bfull%5D=true&z=18",
+  "note": "Панорама 2025: вид на «Гуси». Снимок экрана, направление на странице подобрать",
+  "sha256": "fddfb9e5ecd2a2d773b3018ab64e5b7abcb038ed860a26695e956a6f5d44a2fb",
+  "bytes": 143781
+ },
+ "research/bar-photos/2gis-bar-gus-leto.jpg": {
+  "url": "https://i8.photo.2gis.com/photo-gallery/158d021a-498c-48f4-9d73-75944a3e3043.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Гусь-маскот летом (2026-06-28)",
+  "sha256": "b1fddd99a187154e24723fcf03f11c1763a45276e71b8593e725452e21e41802",
+  "bytes": 941744
+ },
+ "research/bar-photos/2gis-bar-gus-na-bochke.jpg": {
+  "url": "https://i5.photo.2gis.com/photo-gallery/66564e8a-15f1-4681-afe0-7f1459ca8700.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Тот же гусь в рост на бочке, торец стойки (2026-01-07)",
+  "sha256": "f1a0f402cd130abbd22d23af3657c27a93e88c4398a71795454e1c671f5303e1",
+  "bytes": 1322292
+ },
+ "research/bar-photos/2gis-bar-krany-i-polki-iznutri.jpg": {
+  "url": "https://i8.photo.2gis.com/photo-gallery/ceb8345d-f551-4bb6-93be-2a62799c57dd.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Золотая колонна кранов, полки на просвет, форма GUSI, рабочая зона (2026-04-06)",
+  "sha256": "0b39c78be4c3526b822714d97c300178051c32b78c82f6b0a8acba80b7c35b74",
+  "bytes": 649470
+ },
+ "research/bar-photos/2gis-bar-ot-stola27-kamera-igroka.jpg": {
+  "url": "https://i1.photo.2gis.com/photo-gallery/db2d1ce3-6640-4d2d-b857-ab9bb258c0dd.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Почти готовый кадр камеры игрока: стойка целиком, полки в арке, краны, стулья, перегородка с зелёно-красной лампой (2026-04-06)",
+  "sha256": "ec890eae3b62bda387d893da238d5016fe3de2cc7aab125f6e404370a38286bf",
+  "bytes": 549273
+ },
+ "research/bar-photos/2gis-bar-podves-gusi-bokaly.jpg": {
+  "url": "https://i8.photo.2gis.com/photo-gallery/76856770-8c7a-4984-8540-123fd3b2f692.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Деревянные гуси на латунном подвесе, бокалы вниз (2025-05-07)",
+  "sha256": "2c0b409951068f8335ffea736b1dfbf012e9372fcaeaa0f2006208337fdf330a",
+  "bytes": 755880
+ },
+ "research/bar-photos/2gis-bar-ryad-stulev-speredi.jpg": {
+  "url": "https://i3.photo.2gis.com/photo-gallery/529d27ef-1b81-44e5-9263-08b745618ab4.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Стойка фронтально, ряд зелёных стульев, подвес, чёрный потолок над баром (2024-08-13)",
+  "sha256": "3dc8a2dd6a50d5c7554e810f224fdcbb250abee0e203e504aea8a29c670a57ce",
+  "bytes": 888300
+ },
+ "research/bar-photos/2gis-bar-stoleshnitsa-krupno.jpg": {
+  "url": "https://i6.photo.2gis.com/photo-gallery/1ae9ed9c-b564-4793-91af-7945626cc6a5.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Столешница, рифлёный фасад, подсветка под кромкой, гуси на подвесе, стулья (2026-04-06)",
+  "sha256": "24b000f26368a95e3fe2f18309fa0e10d563439c192e7f757d1831e6693502ee",
+  "bytes": 621415
+ },
+ "research/bar-photos/2gis-bar-torets-ot-prohoda.jpg": {
+  "url": "https://i1.photo.2gis.com/photo-gallery/f0333533-97da-4473-8d10-0e155337f317.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Торец стойки, вид вдоль рабочей зоны к окну (2024-09-23)",
+  "sha256": "fcf68f8de824683683521d57ed436b230d5d36fc40cd160b3c5c72d3c11a6c5a",
+  "bytes": 833552
+ },
+ "research/bar-photos/2gis-bar-u-okna-s-tankom.jpg": {
+  "url": "https://i2.photo.2gis.com/photo-gallery/1d682d3b-b77e-4ce3-936b-7a476f7a84a3.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Дальний конец стойки: бра, золотой танк, люстра (2024-08-13)",
+  "sha256": "4e39845f97c4febe7fbe935f7227c10714ac9c605aa84b95b80f161c723873e0",
+  "bytes": 944652
+ },
+ "research/bar-photos/2gis-bar-ugol-gus-shtukaturka.jpg": {
+  "url": "https://i0.photo.2gis.com/photo-gallery/65f1c5f6-ec81-431a-b6db-651cd64e75d9.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Угол стойки: фактурная штукатурка, круглое бра на доске, гусь в клетке, зелёные и чёрные коврики (2026-04-06)",
+  "sha256": "57eb7f5537d27e92b89d536d13c51d344addc742f86eb63c634ba33c66cb3aca",
+  "bytes": 641409
+ },
+ "research/bar-photos/2gis-bar-vecher-noviy-god.jpg": {
+  "url": "https://i6.photo.2gis.com/photo-gallery/196420e9-3e8e-4063-a876-8b91ffb6ad80.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Стойка вечером с новогодней гирляндой (2026-01-07)",
+  "sha256": "7bd5224ad10d3177cc496bc50c73bee6eea935710d73e742866753d0a3447e01",
+  "bytes": 651129
+ },
+ "research/bar-photos/2gis-bar-vecher-temno.jpg": {
+  "url": "https://i1.photo.2gis.com/photo-gallery/72aaf9f3-9f0a-49a2-b8a7-663f826ddbf0.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Стойка в темноте, отблески бутылок (2026-08-06)",
+  "sha256": "1586b3368250fe45177e39a19a845aa44685bab8a651d5a3b1f35efd9ec994df",
+  "bytes": 901633
+ },
+ "research/bar-photos/2gis-bar-zakruglenie-i-stulya.jpg": {
+  "url": "https://i7.photo.2gis.com/photo-gallery/fd689b31-3d57-4f24-bff5-534b77436bb2.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Стойка с закруглением, латунный подвес, стулья, золотой танк GUSI у окна (2025-07-27)",
+  "sha256": "7082967b9bfb9e0d93c688a9e3b02745100d1cf50d6249cd378765d2d8b3ef34",
+  "bytes": 673028
+ },
+ "research/bar-photos/2gis-bochki-na-stellazhe.jpg": {
+  "url": "https://i7.photo.2gis.com/photo-gallery/ca8df626-2843-4c32-8011-27c52cb578fa.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Бочки на стеллаже у кирпичной стены (2026-04-10)",
+  "sha256": "021702d4b1b04b47a5e358746bd7bde600106a9f2f1d2f962d08a0e5b97744b7",
+  "bytes": 420212
+ },
+ "research/bar-photos/2gis-budka-chyornaya-kozha.jpg": {
+  "url": "https://i5.photo.2gis.com/photo-gallery/615cadc2-f6d9-4eea-87dd-cab3ea6627b8.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Чёрный кожаный диван, бар вдали (2026-01-06)",
+  "sha256": "d6180580bfa040d71ef5d5ac48275a924acafec8f579994b93d3a1d470ffef79",
+  "bytes": 1074221
+ },
+ "research/bar-photos/2gis-budka-kletka-bukvy.jpg": {
+  "url": "https://i6.photo.2gis.com/photo-gallery/e4e347a2-4491-46c5-9c9e-a126ba19728d.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Диван в клетку, буквы на перегородке, лампа (2026-04-24)",
+  "sha256": "5d0a357d247edbe13b91ff84d9982a118e097f2f902a2ac731942644f1f4ab0f",
+  "bytes": 338499
+ },
+ "research/bar-photos/2gis-budka-kletka.jpg": {
+  "url": "https://i3.photo.2gis.com/photo-gallery/106b7b9d-6a31-47d9-bdd7-ac09f1e96a73.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Красно-бежевая клетка, вид в зал (2024-12-06)",
+  "sha256": "285c3aba8a6b61e9ad866db19404248e78f53841788ab5599f772be592d00104",
+  "bytes": 728957
+ },
+ "research/bar-photos/2gis-budka-lampa-kolonna.jpg": {
+  "url": "https://i1.photo.2gis.com/photo-gallery/6b0f4bbd-ec91-4980-9a1b-6429f4835fe6.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Будка с голубым диваном, витражная лампа, колонна с бра (2026-11-14)",
+  "sha256": "5bab0babcb3b2f9a38ca1f6b31e5283fc9eb43315613530695e06ebb3f4100ae",
+  "bytes": 1013663
+ },
+ "research/bar-photos/2gis-budka-lampa-vinograd.jpg": {
+  "url": "https://i1.photo.2gis.com/photo-gallery/436db0b3-ff6e-4b09-b168-cfc854ab0029.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Лампа с виноградом, вид на бар через перегородку (2025-10-05)",
+  "sha256": "6bdb1a38fa11301f31e24328598f8c1cfe7027804da4c97caf852e82df116b8b",
+  "bytes": 786365
+ },
+ "research/bar-photos/2gis-divan-bezheviy-pivovarnya.jpg": {
+  "url": "https://i6.photo.2gis.com/photo-gallery/580e80ac-c616-4ab7-bdaa-1fa27b3eb3e2.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Бежевый диван у пивоварни (2025-05-13)",
+  "sha256": "21cbf751a281a2bcde4fe91447125c94061583ed30be18cf637ed625afc986dd",
+  "bytes": 856970
+ },
+ "research/bar-photos/2gis-dver-krupno.jpg": {
+  "url": "https://i1.photo.2gis.com/photo-gallery/091b5eb7-287a-47b8-a53e-754d08a9a663.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Входная дверь: чёрная рама, наклейки, часы работы",
+  "sha256": "8d3d196f664047ddc3bde83c1b7537cec3cc9afa76fce5b3f3196ae08e78c9e9",
+  "bytes": 344444
+ },
+ "research/bar-photos/2gis-fasad-parkovka.jpg": {
+  "url": "https://i7.photo.2gis.com/images/branch/1/140737496828386_0b38.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Фасад днём, щит парковки",
+  "sha256": "288e9996da36453b442185e0b2474a04f6a6dd842ff2897d3306b9d97483c690",
+  "bytes": 298478
+ },
+ "research/bar-photos/2gis-fasad-vecher.jpg": {
+  "url": "https://i6.photo.2gis.com/photo-gallery/beb4c848-381e-45d3-9568-5d2c3eb85a80.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Фасад комплекса, въезд, вывески «Теплица», Kukuruzza, «Гуси»",
+  "sha256": "39032b28efd55a65d5dcb8e299c04411f6772b90e8f577d0c6eff6ad888f4155",
+  "bytes": 544918
+ },
+ "research/bar-photos/2gis-hostes-stoyka.jpg": {
+  "url": "https://i1.photo.2gis.com/photo-gallery/a413757f-eaf4-46b6-90fa-6c9b2eff46a6.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Стойка хостес: рифлёная зелёная, белая полка, светящиеся трубки, часы (2024-06-25)",
+  "sha256": "5b4580de3af332e8bb5692f09ca0f75c803eafc8c1deb0de6824747d98505fdc",
+  "bytes": 807488
+ },
+ "research/bar-photos/2gis-koridor-bar-naskvoz.jpg": {
+  "url": "https://i0.photo.2gis.com/photo-gallery/370f42d1-98d0-4055-a4dc-79b80eb2ea8b.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Обратная сторона барных полок из входного коридора: рейка, латунный поручень, подсветка, шестигранная плитка (2026-12-14)",
+  "sha256": "6a94366c04c7c7ada48294023307ae96a9269eacb18d6e3737bb08ffcd9168a1",
+  "bytes": 863818
+ },
+ "research/bar-photos/2gis-koridor-vitrina-krupno.jpg": {
+  "url": "https://i2.photo.2gis.com/photo-gallery/a5974a98-4663-4904-b181-f02855cb04ac.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Красная витрина мерча крупно (2026-12-14)",
+  "sha256": "bf669c0704199574123615e69a96ac4c4bd3d8a088b29ea49605806abf7cabca",
+  "bytes": 831486
+ },
+ "research/bar-photos/2gis-koridor-vitrina-mercha.jpg": {
+  "url": "https://i9.photo.2gis.com/photo-gallery/70dda296-3116-4924-9b52-d21d67feb3d7.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Коридор между баром и красной витриной мерча, голые лампы, труба (2026-12-14)",
+  "sha256": "39dd85040babad11a3d872b3184170fd6c641da4f2c7ac8883aafce7dc287be2",
+  "bytes": 708608
+ },
+ "research/bar-photos/2gis-kuhnya-reyki-i-zelen.jpg": {
+  "url": "https://i4.photo.2gis.com/photo-gallery/29c40f78-5fb8-40bb-bf08-451acf38fba3.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Рейки, папоротники, кессон (2025-04-01)",
+  "sha256": "4e25b4ae5821b796733176fab1b6156f3d8b343153e6324c4fca3661799d5670",
+  "bytes": 810460
+ },
+ "research/bar-photos/2gis-lampa-i-lyustra-vecher.jpg": {
+  "url": "https://i5.photo.2gis.com/photo-gallery/b0e33770-eae7-4526-beb3-bea11ddef82c.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Лампа, люстра, фотографии на колонне (2026-01-10)",
+  "sha256": "4422f2b25914929d04e3dc6301f87b8faf51a08fbe4a4e1b79d8fa4111ec2f71",
+  "bytes": 666267
+ },
+ "research/bar-photos/2gis-lampa-maki.jpg": {
+  "url": "https://i8.photo.2gis.com/images/branch/1/140737496828273_83ec.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Лампа с красными цветами, 2016 (2016-04-30)",
+  "sha256": "bb2c2f887557ba3119cf3cf518b243dea646b195c12c23f5ce23e3883a0f3702",
+  "bytes": 233076
+ },
+ "research/bar-photos/2gis-lampa-strekozy.jpg": {
+  "url": "https://i4.photo.2gis.com/photo-gallery/c94eb0dd-2fa0-45b8-81d9-494e655dd930.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Лампа Тиффани со стрекозами (2026-09-25)",
+  "sha256": "fae184d014734f7e0d88e8774263b06fd6884e109483a4a2bf8bd139ca2e7117",
+  "bytes": 802831
+ },
+ "research/bar-photos/2gis-lampa-zima.jpg": {
+  "url": "https://i5.photo.2gis.com/photo-gallery/8da0a2c4-c821-4357-b0fe-99d139fa74ea.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Лампа на перегородке зимой (2026-01-07)",
+  "sha256": "65dfa7aa9876aee205e12803c31a427811831d542b04c835770b618cf3f98cdd",
+  "bytes": 1149173
+ },
+ "research/bar-photos/2gis-lyustra-vecher.jpg": {
+  "url": "https://i5.photo.2gis.com/photo-gallery/a4fff890-9a3b-4dd6-b637-64cf7cb4e3c7.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Люстра и окна вечером (2026-09-25)",
+  "sha256": "cece1daeb34debde2997ea7d43324832f3a279fa4483412ae714eb93bc459179",
+  "bytes": 752419
+ },
+ "research/bar-photos/2gis-menyu-v-ramke.jpg": {
+  "url": "https://i8.photo.2gis.com/photo-gallery/75f4ed37-299b-498a-aa9a-2e8efaa5889f.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Меню фестиваля в раме, кирпичный угол (2025-07-27)",
+  "sha256": "98eac22d0eb0ef0137af0e78518cf35e1ab5d3c2fb52ab4f5b71ed8989ba87cf",
+  "bytes": 927906
+ },
+ "research/bar-photos/2gis-okna-girlyanda.jpg": {
+  "url": "https://i9.photo.2gis.com/photo-gallery/645cd0d1-4d92-4311-88d3-cdd6f751885c.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Окна с гирляндой (2025-01-06)",
+  "sha256": "454820d6f6dedf3c8383d8e563db15a0962213a10bcd1c4a3d59cb5688f03cb5",
+  "bytes": 431855
+ },
+ "research/bar-photos/2gis-okna-polki-s-gusyami.jpg": {
+  "url": "https://i2.photo.2gis.com/photo-gallery/896af2b4-195a-4c7c-b80c-867d745700b7.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Простенок с полками и фигурками гусей (2025-10-05)",
+  "sha256": "e1cfd6a0658b61fd3a990b8850731e47c09cbe269c785cb553ebd8037bb4fea3",
+  "bytes": 780129
+ },
+ "research/bar-photos/2gis-peregorodka-i-okna.jpg": {
+  "url": "https://i9.photo.2gis.com/photo-gallery/6b713808-b52f-4a6d-aa56-32d1c5e33461.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Перегородка с розеткой, окна на веранду (2025-07-18)",
+  "sha256": "21c62eccb27e7d9c39546ab2f6794a2f06b04ea2b046363f2ac70b550b3ecfd5",
+  "bytes": 484505
+ },
+ "research/bar-photos/2gis-pivovarnya-fasad-stoly.jpg": {
+  "url": "https://i9.photo.2gis.com/photo-gallery/eb0bc20c-d907-441b-b287-70db3790b18d.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Стена пивоварни фронтально, колонна, зелёные кресла (2025-07-27)",
+  "sha256": "c46063eed02527ea4bbdd35046b8144bbf69a69266c4c85239cb6b295c783872",
+  "bytes": 609394
+ },
+ "research/bar-photos/2gis-pivovarnya-ot-stola.jpg": {
+  "url": "https://i9.photo.2gis.com/photo-gallery/f77e430c-f63a-4f01-b47a-810d47966645.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Пивоварня со стороны диванов, буквы «#япьюгуси» (2025-05-09)",
+  "sha256": "411b1e4091a816c298675dd7e5c1f154520a41c330ecaf44f38f1619e94d04ba",
+  "bytes": 834378
+ },
+ "research/bar-photos/2gis-pivovarnya-steklo-krugliy-stol.jpg": {
+  "url": "https://i8.photo.2gis.com/photo-gallery/af381f77-d63f-42cf-bbc0-a5f79f85cbe6.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Стекло пивоварни, медно-стальные танки, кирпич, круглый стол № 12 (2026-04-06)",
+  "sha256": "ad191184d7e324d3c88bf7ec07149edd110324e32e081c7edaefa2b9fa8eb9e6",
+  "bytes": 582567
+ },
+ "research/bar-photos/2gis-pivovarnya-steklo-krupno.jpg": {
+  "url": "https://i0.photo.2gis.com/photo-gallery/692116ca-f1f4-49ad-a44f-50464aaf58ff.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Танки за стеклом (2026-02-08)",
+  "sha256": "f8fe42eda0b466496057668f55a98f41755a3a8c0af369edc6e6dbc2cccd3667",
+  "bytes": 799598
+ },
+ "research/bar-photos/2gis-pivovarnya-zimoy.jpg": {
+  "url": "https://i9.photo.2gis.com/photo-gallery/d403bcd9-76b2-42a5-a620-5768afc3497f.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Пивоварня, зима 2026 (2026-01-07)",
+  "sha256": "d3ead18def7c2911c8d7983800ccc06d692e60b4b409bc0c0192a4a6c036c4ff",
+  "bytes": 1103861
+ },
+ "research/bar-photos/2gis-podstavka-i-stoleshnitsa.jpg": {
+  "url": "https://i5.photo.2gis.com/photo-gallery/32ff093b-d5fc-45c5-b729-0f554b5ed5f1.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Подставка на тёртой столешнице (2025-07-18)",
+  "sha256": "605519a70e9d8110770995e21aed0e6f2a3d457130b1f2f1019422ff62e8cb9f",
+  "bytes": 805271
+ },
+ "research/bar-photos/2gis-podstavka-krupno.jpg": {
+  "url": "https://i3.photo.2gis.com/photo-gallery/c2cae4d8-b3c3-4c75-8494-e4db6240630a.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Подставка GUSI крупно (2024-04-22)",
+  "sha256": "f58113e22b3cdc9d82e302416745d2f2ac695c7f8ccc158113fb8279d043c957",
+  "bytes": 651035
+ },
+ "research/bar-photos/2gis-staroe-bar-2017.jpg": {
+  "url": "https://i9.photo.2gis.com/images/branch/1/140737514281288_5c40.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "СТАРЫЙ интерьер: стойка и чёрные стулья (2017-12-16)",
+  "sha256": "5553bd5c1683c06980574d907628fa97ffe733de146a30d8eb9e2a43c3629384",
+  "bytes": 425761
+ },
+ "research/bar-photos/2gis-staroe-bar-2022.jpg": {
+  "url": "https://i5.photo.2gis.com/images/branch/0/30258560073409264_41db.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "СТАРЫЙ интерьер: последний датированный кадр старой стойки (2022-05-01)",
+  "sha256": "61f379d482fd32997d212ae9234e174ae54db3bd7adc920c4249f27f05bd3503",
+  "bytes": 782613
+ },
+ "research/bar-photos/2gis-staroe-bar-zeleniy-shkaf-2016.jpg": {
+  "url": "https://i8.photo.2gis.com/images/branch/1/140737496828309_3db6.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "СТАРЫЙ интерьер: зелёный барный шкаф с часами, шотландка (2016-04-30)",
+  "sha256": "04b2df37bb3173c07f67e1d75d8f1ca423c9e42060272da9011ce28ed951da2e",
+  "bytes": 513921
+ },
+ "research/bar-photos/2gis-staroe-budka-shotlandka-2018.jpg": {
+  "url": "https://i2.photo.2gis.com/images/branch/1/140737521298019_1e3d.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "СТАРЫЙ интерьер: шотландка и плитка (2018-08-27)",
+  "sha256": "16a5ecc7c5b6b87b315f4a7e9110e0fcb432286721b49323298a1667e715e149",
+  "bytes": 256338
+ },
+ "research/bar-photos/2gis-staroe-koridor-2022.jpg": {
+  "url": "https://i8.photo.2gis.com/images/branch/0/30258560073409265_4456.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "СТАРЫЙ интерьер: коридор входа, витрина мерча (2022-05-01)",
+  "sha256": "0f0f4d1d92f97b0b587f17d1c2952cfbfc4952c5f07979c4c7dea9bce603d513",
+  "bytes": 769025
+ },
+ "research/bar-photos/2gis-staroe-krany-2016.jpg": {
+  "url": "https://i4.photo.2gis.com/images/branch/1/140737496828296_287c.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "СТАРЫЙ интерьер: чёрная колонна кранов (2016-04-30)",
+  "sha256": "bb57cef1e9e1f1d1e7542af186fae072c2f7d38ae86db61d1547be559a91ac52",
+  "bytes": 421551
+ },
+ "research/bar-photos/2gis-staroe-krasnaya-stena-2015.jpg": {
+  "url": "https://i9.photo.2gis.com/images/branch/1/140737494874637_b508.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "СТАРЫЙ интерьер: красная стена с птицами, лампы-котелки (2015-12-07)",
+  "sha256": "fb42424ecd7231c62eac3f7e9c38ac652ec9295bca99d267a664820ba598661b",
+  "bytes": 164372
+ },
+ "research/bar-photos/2gis-staroe-krasnaya-stena-2021.jpg": {
+  "url": "https://i5.photo.2gis.com/images/branch/0/30258560094438774_f747.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "СТАРЫЙ интерьер: будка, красная стена (2021-04-10)",
+  "sha256": "75c6a987dd8d75a18253365ff77c951f55b6149c9ec5a507737a6793d960c903",
+  "bytes": 901426
+ },
+ "research/bar-photos/2gis-staroe-zal-2018.jpg": {
+  "url": "https://i1.photo.2gis.com/images/branch/1/140737520447189_18f0.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "СТАРЫЙ интерьер: зал со стойкой слева и красной стеной (2018-08-06)",
+  "sha256": "cc444b2bdd80ea7b55fa3ba35f91a9bda9d756d944b11556da8fc3bf55767bc6",
+  "bytes": 408214
+ },
+ "research/bar-photos/2gis-tablichka-gus-bron.jpg": {
+  "url": "https://i2.photo.2gis.com/photo-gallery/45f9cdbb-db61-435d-8bcd-e11790ef9470.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Табличка-гусь «Забронировано», ведёрко (2026-04-06)",
+  "sha256": "9449dd7d25fafee39f10184d098da098ea7cfd264e781eac2bc5eaa9d847a9b2",
+  "bytes": 413488
+ },
+ "research/bar-photos/2gis-tehnopark-bashni.jpg": {
+  "url": "https://i3.photo.2gis.com/images/branch/1/140737500057799_45bb.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Башни Технопарка с подсветкой",
+  "sha256": "4739cfba4fc02a5d790e61a1287b218ddcc7203cc03a40ca7ebe3b01a9b41eb2",
+  "bytes": 136965
+ },
+ "research/bar-photos/2gis-tualet-rakovina.jpg": {
+  "url": "https://i8.photo.2gis.com/images/branch/0/30258560094439258_fb1f.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Туалет: чёрная плитка кабанчик (2021-04-10)",
+  "sha256": "81fa428310b9ea034bbd33364a12f2643715456d4ffeda4e12b7e5efa203ecc6",
+  "bytes": 885091
+ },
+ "research/bar-photos/2gis-tualet-zerkala.jpg": {
+  "url": "https://i0.photo.2gis.com/photo-gallery/8e15bf01-2f94-4b65-b629-4de98ed65046.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Туалет: зеркала, белый шов (2025-07-27)",
+  "sha256": "7c0b40a24233cee4e66345875ee5fe21a96dbb5a5143e6f62f1550775d1c1021",
+  "bytes": 891560
+ },
+ "research/bar-photos/2gis-ugol-divan-i-stol.jpg": {
+  "url": "https://i3.photo.2gis.com/photo-gallery/76e8e8fc-97c4-43e3-a751-8eb0eb30bfa0.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Вид с дивана на колонну и пивоварню, ведёрко с приборами, бокал на подставке (2025-06-01)",
+  "sha256": "68df590ede18ac2977076980b588836e81d21349aec1d5fdb0ca7dc25285e6fb",
+  "bytes": 515550
+ },
+ "research/bar-photos/2gis-ugol-kirpich-i-kuhnya.jpg": {
+  "url": "https://i7.photo.2gis.com/photo-gallery/25b76fa0-7d18-448b-8edd-4f0d5be3aa8a.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Кирпичный угол с фото, бочка, открытая кухня (2024-06-25)",
+  "sha256": "85eec32d56c4a545f0b042b2a2fdd609b5b9e632b71e2b2f7ce71ab307cdf291",
+  "bytes": 893894
+ },
+ "research/bar-photos/2gis-veranda-kletka.jpg": {
+  "url": "https://i0.photo.2gis.com/images/branch/0/30258560094484346_659a.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Веранда: диваны в клетку, балки (2021-05-25)",
+  "sha256": "40ff463657478d2c15d2a3a54f098789b4cbc8e6a6d5314e399ee45eab052525",
+  "bytes": 953810
+ },
+ "research/bar-photos/2gis-veranda-obogrevatel.jpg": {
+  "url": "https://i4.photo.2gis.com/photo-gallery/618a847f-9489-432a-9583-aa0648f1405a.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Веранда: обогреватель, деревянный потолок (2025-08-11)",
+  "sha256": "dc28fbe8db3339d990db94f30bcf45c45fbf3c3f03745efc584e2ea5aa1f95a9",
+  "bytes": 1004402
+ },
+ "research/bar-photos/2gis-veranda-osen.jpg": {
+  "url": "https://i7.photo.2gis.com/photo-gallery/8afefeca-7263-4728-a456-89bb7befe053.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Веранда осенью 2026 (2026-11-14)",
+  "sha256": "e47f2e9f11143cc0c534501c4c58803f736832c164d780feab4973196b83a080",
+  "bytes": 956699
+ },
+ "research/bar-photos/2gis-veranda-snaruzhi.jpg": {
+  "url": "https://i9.photo.2gis.com/images/branch/1/140737521298963_b5de.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Стеклянная веранда снаружи",
+  "sha256": "7bd6b0344afcfc4080d5acb11a344f14af5e35ecf19f50941f2a5505513b8782",
+  "bytes": 285281
+ },
+ "research/bar-photos/2gis-vhod-i-vyveska-sumerki.jpg": {
+  "url": "https://i0.photo.2gis.com/images/branch/0/30258560166995537_28d4.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Вход и вывеска в сумерках",
+  "sha256": "f5502c9166c8095cae692786b6db66a82da8b06fbd7ba5bd4f50bb90020c5495",
+  "bytes": 901755
+ },
+ "research/bar-photos/2gis-vhod-prohod-plitka.jpg": {
+  "url": "https://i0.photo.2gis.com/photo-gallery/4c3a713b-db6e-4559-a997-69343a600aec.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Проход от хостес в зал: граница плитки и дерева, зеркала (2024-09-23)",
+  "sha256": "6fec35e8679aec92cb7929cf2ebef461ef944a88c1d3bdf562449757ac212597",
+  "bytes": 842672
+ },
+ "research/bar-photos/2gis-vyveska-noch.jpg": {
+  "url": "https://i0.photo.2gis.com/photo-gallery/36ee7207-5478-4c07-8ead-bae8df3e1c00.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Вывеска «·Г·У·С·И· ресторан пивоварня» ночью",
+  "sha256": "edfb70478f5ed57ad8f6520a0db1e3fbcda73dc1ed54101d474468fc4ffa8e61",
+  "bytes": 733966
+ },
+ "research/bar-photos/2gis-zal-na-okna-i-pivovarnyu.jpg": {
+  "url": "https://i1.photo.2gis.com/photo-gallery/affc21c3-2ced-41b3-8f57-842e6733f27f.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Зал в сторону окон (слева) и пивоварни (в глубине): кессоны, шары, люстра, колонна (2026-04-06)",
+  "sha256": "54361cb9033913d7ea252b05f6c97af6325b4ec9a57acf36c5f3dc013c1acc65",
+  "bytes": 517107
+ },
+ "research/bar-photos/2gis-zal-obschiy-ot-stola33-na-bar.jpg": {
+  "url": "https://i4.photo.2gis.com/photo-gallery/21c0e934-7fb6-47f9-bb2c-6fd088866eef.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Главный общий кадр: проход вдоль кухни, стойка, люстра, колонна, перегородки, витражные лампы, выход и гусь слева (2026-04-06)",
+  "sha256": "4267773acd0c1dd044215aa8d4cb01487e4fb4289f6d840c31552acfd71f3557",
+  "bytes": 540505
+ },
+ "research/bar-photos/2gis-zal-ot-kuhni-na-bar.jpg": {
+  "url": "https://i8.photo.2gis.com/photo-gallery/25f87cb5-f2aa-485f-aa58-ffce33dd74e5.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Диван вдоль открытой кухни, рейки с гирляндой, папоротники, зеркала-арки, стойка вдали (2026-04-06)",
+  "sha256": "b50ce1bc48d160e65de107ff214a29accea0c87d5a154fa0951499df2703cb6d",
+  "bytes": 526332
+ },
+ "research/bar-photos/2gis-zal-ot-pivovarni-na-bar-i-okna.jpg": {
+  "url": "https://i1.photo.2gis.com/photo-gallery/e1b59314-e56a-4ee8-a3b4-dbd5a9d78e55.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Весь зал из дальнего угла: столы у кухни, зеркала, бар, окна (2026-04-10)",
+  "sha256": "3b71eb57c162e142c57d43e22dd969bb6aa67f605091a9e7bf61aa643f513aaf",
+  "bytes": 459677
+ },
+ "research/bar-photos/2gis-zelen-na-peregorodke.jpg": {
+  "url": "https://i3.photo.2gis.com/photo-gallery/5d3662d4-aced-49d4-ba1c-2d473283b9a8.jpg",
+  "page": "https://2gis.ru/novosibirsk/firm/70000001019070269/tab/photos",
+  "note": "Ящик с зеленью на перегородке, вентиляция (2026-12-14)",
+  "sha256": "18581a96a63a2ccf0738eebe5b42eae3baaacde1fde6d05ab103a22b35a3f9dd",
+  "bytes": 731229
+ },
+ "research/bar-photos/plan-restoplace-oficialnaya-shema.png": {
+  "url": null,
+  "page": "https://restoplace.ws/?address=9c5efac3ef23ea3d607d",
+  "note": "Официальная схема зала. Снимок экрана страницы брони, 22.12.2026",
+  "sha256": "d172ba16335d8544db1c735fdde9e89c21c7a98cc567430ffc806004b202a171",
+  "bytes": 672344
+ },
+ "research/bar-photos/site-staroe-zal-gusi-rest.jpg": {
+  "url": "https://static.tildacdn.com/tild6331-6266-4136-b436-613864363732/_281.jpg",
+  "page": "https://gusi.rest/gusivacademe",
+  "note": "СТАРЫЙ интерьер на обложке сайта бара",
+  "sha256": "64ce3d4182d821c812e4a4a1ea6ff401cbbd06ddb86eaa18bcda12e1be4d2da9",
+  "bytes": 313627
+ },
+ "research/bar-photos/yandex-bar-krany-barmeny.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/16138055/2a0000019cb3df91695923365e08b3a5ae28/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Бармены у кранов",
+  "sha256": "e381dd4998daacbf643f7b5d0ecc509f7e316c4813709020afeea93deca6376e",
+  "bytes": 200681
+ },
+ "research/bar-photos/yandex-barmen-koktejl.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/17651669/2a0000019cb3df910f3327bad8a693e60660/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Бармен, коктейль, коврик GUSI",
+  "sha256": "429531f57ce81c0f62f6493ed3590af64cd37eef29344eea1fb1d63e7130d673",
+  "bytes": 124111
+ },
+ "research/bar-photos/yandex-doska-nastoek-v-akademe.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/12813249/2a0000018fa507318346e3ca006e2f7ce29e/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Доска с настойками, выжжено «GUSI в Академе»",
+  "sha256": "04e26d80f302c6a8ee3551a4915c389032d1da00d7f026e36f9f56892792c732",
+  "bytes": 248453
+ },
+ "research/bar-photos/yandex-elka-u-hostes.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/19244654/2a000001a289533476198226b3aa7fb00224/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Ёлка, зелёная филёнчатая дверь, зелёные кресла",
+  "sha256": "8ba43b259b4a46b398abe116b519ffeebd134a382100d6ef0c9b929c45e9118e",
+  "bytes": 205450
+ },
+ "research/bar-photos/yandex-fasad-den.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/16569030/2a00000198f3f52b5b4ccb8181f3b9734b5e/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Фасад и парковка днём",
+  "sha256": "68cba3202e35399d839a5860f4bc198f16c7a53f98915dd23a522d4a5a2cff11",
+  "bytes": 247939
+ },
+ "research/bar-photos/yandex-fasad-panorama.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/16443419/2a0000019a86fe84b5208fe391a5a6f8e2b7/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Изогнутая кирпичная стена и башни",
+  "sha256": "d23223749578a57cb7d7bfb3b3e4640e0572d60f85070928828394e74319b62c",
+  "bytes": 188141
+ },
+ "research/bar-photos/yandex-holodilnik-banki.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/18140291/2a0000019cb3df96a0888081621032445dff/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Холодильник с банками GUSI",
+  "sha256": "7d4a4ff00c41355be68a3d9581063c9396d019055e8a739747b33c447908782a",
+  "bytes": 359378
+ },
+ "research/bar-photos/yandex-krany-naliv.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/13052575/2a0000018fa5072dc6fa531453c82c1513bd/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Налив в кружку с логотипом",
+  "sha256": "e9d6155dc25b3e5a2cb34d27fe10b06eabe9706a3abb8a3fef35a6e55a574078",
+  "bytes": 90422
+ },
+ "research/bar-photos/yandex-kruzhka-granenaya.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/5102477/2a0000018fa507320c6aed62f0606ea9eeca/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Гранёная кружка на тёртом столе",
+  "sha256": "1a8bfdc475efe84e85f7bffe5f0e07ecf261be9eb028dbe6943022e366683ae2",
+  "bytes": 201317
+ },
+ "research/bar-photos/yandex-kruzhka-gusi-kolbaska.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/13078542/2a0000018fa507312bb96381e397292c41ec/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Кружка с надписью GUSI",
+  "sha256": "d743ffdafc4c9dfd98f52f664fb496e7ac54fa3e671993b37ace9054a036de8f",
+  "bytes": 138067
+ },
+ "research/bar-photos/yandex-oficiant-zal.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/11471993/2a0000018fa5078b04eb4fba09269c2cb078/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Официант в форме в зале (точка сети не подписана)",
+  "sha256": "17b387a3924bad368c2f1f97477c23cf309bb3ef240864e3415726c130331909",
+  "bytes": 116233
+ },
+ "research/bar-photos/yandex-set-gus-pem-pivo.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/11622009/2a0000018fa5072c1e3df062d19924859ea8/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Сет и красная фигурка гуся",
+  "sha256": "53b69587417cbd11ee81d74b1e9888283703399db83417a6113038271441fe03",
+  "bytes": 135169
+ },
+ "research/bar-photos/yandex-vhod-zima.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/18152412/2a0000019ccf183c591e4a52b3f3ef420ce0/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Вход зимой: дверь в хвойной рамке, козырёк, скамья",
+  "sha256": "4a1bf48f1879fbc66b04a9bf72e90817b8e8549960064043310138802d18056e",
+  "bytes": 224339
+ },
+ "research/menu-photos/bar-menu-2026-09-p1.jpg": {
+  "url": "https://static.tildacdn.com/tild3862-6331-4432-b339-353363363331/___092026__1.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Лист меню",
+  "sha256": "b1c97467db6db1169137b0713598a7520a2e617cc594da7ab651aa3353bdc7d0",
+  "bytes": 343422
+ },
+ "research/menu-photos/bar-menu-2026-09-p2.jpg": {
+  "url": "https://static.tildacdn.com/tild6137-3962-4937-a530-346131636431/___092026__2.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Лист меню",
+  "sha256": "85d7e56fd0a4bee84b4b5027d5d105e0dc56186eac5bc477a4c78d6252b77d16",
+  "bytes": 362149
+ },
+ "research/menu-photos/dishes/beerboard-софт-стайл.jpg": {
+  "url": "https://static.tildacdn.com/stor6532-6639-4466-b638-313663376163/25788672.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: BEERBOARD СОФТ СТАЙЛ",
+  "sha256": "18c90cf02da687eb1affdd84da8c9b4fb0724d3b3924bea41ebd0847f30820eb",
+  "bytes": 348767
+ },
+ "research/menu-photos/dishes/beerboard-фри-стайл.jpg": {
+  "url": "https://static.tildacdn.com/stor3862-3336-4464-a366-623737346631/75349669.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: BEERBOARD ФРИ СТАЙЛ",
+  "sha256": "ee60d66ed676ff8124fcf897cd18e6f6b66646b7bad6a43cbf5bb438e6cab007",
+  "bytes": 228956
+ },
+ "research/menu-photos/dishes/beerboard-хард-стайл.jpg": {
+  "url": "https://static.tildacdn.com/stor6331-3564-4736-b765-633531333439/94179064.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: BEERBOARD ХАРД СТАЙЛ",
+  "sha256": "4659da18346602e27a2f0d6d627fcad055aa663bb5e6fd95834cadabc672f828",
+  "bytes": 266051
+ },
+ "research/menu-photos/dishes/friendsboard-стайл.jpg": {
+  "url": "https://static.tildacdn.com/stor3461-3566-4635-b739-303966653264/32476736.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: FRIENDSBOARD СТАЙЛ",
+  "sha256": "2059076830d8c2f1f5b14da584ec97be5aae1634cd3d96f4c34b612c34002525",
+  "bytes": 341192
+ },
+ "research/menu-photos/dishes/gus-burger.jpg": {
+  "url": "https://static.tildacdn.com/stor3062-3434-4163-b163-316230646439/20831631.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: GUS'BURGER",
+  "sha256": "1e7896ed279096c31e1a1a0b57e75103ce7f806525668566c341530fd3a6f13a",
+  "bytes": 239462
+ },
+ "research/menu-photos/dishes/poutine.jpg": {
+  "url": "https://static.tildacdn.com/stor3636-3064-4662-a337-663334633765/91179322.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: POUTINE",
+  "sha256": "6331a6e755b075f787efd1a750cab41e013d216f9c08d4a3b81296cbe3c7f3b3",
+  "bytes": 187509
+ },
+ "research/menu-photos/dishes/ассорти-орехов.jpg": {
+  "url": "https://static.tildacdn.com/stor6161-3234-4237-b362-633761326466/92150915.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: АССОРТИ ОРЕХОВ",
+  "sha256": "bf0e0499282fcc03f4d6aab4b821e740c8996361e1c48d7fccbb2945ee1f8e4c",
+  "bytes": 128555
+ },
+ "research/menu-photos/dishes/ассорти-рёбрышек.jpg": {
+  "url": "https://static.tildacdn.com/stor3763-6536-4934-a662-343237613230/4519ebf2720f2e442230f60242cb03b3.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: АССОРТИ РЁБРЫШЕК",
+  "sha256": "0b24946453341a10568f4a1fe47fb2457b4cc5e6395f451fac44f6656dab18a6",
+  "bytes": 740562
+ },
+ "research/menu-photos/dishes/борисыч.jpg": {
+  "url": "https://static.tildacdn.com/stor3734-6566-4666-b066-653463326462/44817682.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: БОРИСЫЧ",
+  "sha256": "60a4db59f5cb4c41071311227ea9ebe7dc0761d8c3eb9ad26c3ce9de065b3b72",
+  "bytes": 307760
+ },
+ "research/menu-photos/dishes/борщ-ваще-огонь.jpg": {
+  "url": "https://static.tildacdn.com/stor6164-6162-4462-a638-613036396634/20950834.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: БОРЩ «ВАЩЕ ОГОНЬ»",
+  "sha256": "8b30fe8cad0518f9ffd2637809c7172025b8d48be0e7808c718472783899c25d",
+  "bytes": 304184
+ },
+ "research/menu-photos/dishes/бургер-с-рёберным-мясом.jpg": {
+  "url": "https://static.tildacdn.com/stor3030-3564-4732-a236-623235346334/71374802.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: БУРГЕР С РЁБЕРНЫМ МЯСОМ",
+  "sha256": "954df9a3854bc3d3e8308419516748fc4bfa2dd3eb3426bc774c7c052ba8835e",
+  "bytes": 156092
+ },
+ "research/menu-photos/dishes/говядина-на-сковородке.jpg": {
+  "url": "https://static.tildacdn.com/stor3639-3638-4232-b362-633462353039/77436742.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ГОВЯДИНА НА СКОВОРОДКЕ",
+  "sha256": "b4076c8e9135a1d688de8351f31f3bdf6d5f74efe6ee8faaae215668f1581e80",
+  "bytes": 200484
+ },
+ "research/menu-photos/dishes/гренки-чесночные.jpg": {
+  "url": "https://static.tildacdn.com/stor3464-3539-4937-b064-396132303933/34833720.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ГРЕНКИ ЧЕСНОЧНЫЕ",
+  "sha256": "1fbe2c745c143dd02a3d4df5630d429ccc9b0fff7843ce92e18ea29fadbab48f",
+  "bytes": 212478
+ },
+ "research/menu-photos/dishes/греческий-с-маслинами-каламати.jpg": {
+  "url": "https://static.tildacdn.com/stor6163-3634-4039-a163-353362643735/89595394.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ГРЕЧЕСКИЙ С МАСЛИНАМИ КАЛАМАТИ",
+  "sha256": "ae1399fc5bf68490030d9d7735d0ed620a751b651b0cbf6f228eed491d7faf7a",
+  "bytes": 188666
+ },
+ "research/menu-photos/dishes/дары-моря.jpg": {
+  "url": "https://static.tildacdn.com/stor3036-6432-4337-a538-323530353665/74028548.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ДАРЫ МОРЯ",
+  "sha256": "be1ef3e3f553d85eb278546215c552ade07252b07b539c41a615e6d419d8da7a",
+  "bytes": 352755
+ },
+ "research/menu-photos/dishes/джерки-копчёные.jpg": {
+  "url": "https://static.tildacdn.com/stor3235-6632-4433-a537-653135663233/86541657.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ДЖЕРКИ КОПЧЁНЫЕ",
+  "sha256": "73cfa1449f335e7f55dcd5ca1903d470826ddb58e79ba448c1f31f7a48462ec0",
+  "bytes": 184535
+ },
+ "research/menu-photos/dishes/индейка-стейк.jpg": {
+  "url": "https://static.tildacdn.com/stor3530-3164-4363-a262-663762333336/33c841a6501838039d0c4619d96d1618.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ИНДЕЙКА СТЕЙК",
+  "sha256": "7890380c83888df23d4cee2339b7e74f7314062082fb56dd808a9ed922fe8013",
+  "bytes": 729333
+ },
+ "research/menu-photos/dishes/кальмар-гриль.jpg": {
+  "url": "https://static.tildacdn.com/stor3634-3838-4136-a632-306339633333/636f7b52dfe396e5237469071507569f.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: КАЛЬМАР ГРИЛЬ",
+  "sha256": "5be507901498cfc2a5200291bb18607ddf4fb9fc492a201eafb030c168065f80",
+  "bytes": 765409
+ },
+ "research/menu-photos/dishes/картофель-фри.jpg": {
+  "url": "https://static.tildacdn.com/stor6464-6238-4236-a631-373235666339/58766837.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: КАРТОФЕЛЬ ФРИ",
+  "sha256": "15932781b6963921cedf8ad73d2887c5f50cd7e8e38b36318169ed653d43b1f0",
+  "bytes": 358246
+ },
+ "research/menu-photos/dishes/колбаска-фирменная.jpg": {
+  "url": "https://static.tildacdn.com/stor3365-3666-4135-a665-383464333966/15665272.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: КОЛБАСКА ФИРМЕННАЯ",
+  "sha256": "9b1aa657feb1b42010f43478362eab0e632bed4d29adf02d6ad8929a1a740a51",
+  "bytes": 218047
+ },
+ "research/menu-photos/dishes/колбаски-мюнхенские.jpg": {
+  "url": "https://static.tildacdn.com/stor6435-6133-4336-b866-643435393333/71268659.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: КОЛБАСКИ МЮНХЕНСКИЕ",
+  "sha256": "3ddcaa9214396a8856dd40a9c17b1e831b01e26cc524215b7b28528346449ad5",
+  "bytes": 219080
+ },
+ "research/menu-photos/dishes/колбаски-на-шампуре.jpg": {
+  "url": "https://static.tildacdn.com/stor6636-6335-4337-a432-313633626362/883059814c39312b876eda0807be573f.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: КОЛБАСКИ НА ШАМПУРЕ",
+  "sha256": "336ae91210d8f29941a07fd4b9ade8c7515318672e380aedf401e9a3162d5c88",
+  "bytes": 649672
+ },
+ "research/menu-photos/dishes/копчёное-рёберное-мясо.jpg": {
+  "url": "https://static.tildacdn.com/stor3537-3336-4932-a338-333838643932/801da1ef5c8e534c1394c6bcecb65811.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: КОПЧЁНОЕ РЁБЕРНОЕ МЯСО",
+  "sha256": "39ffb6b938eff163d2948ee3b51ea58ed598356625e4c7d24bbbab5df8336829",
+  "bytes": 558608
+ },
+ "research/menu-photos/dishes/котлеты-из-щуки.jpg": {
+  "url": "https://static.tildacdn.com/stor3436-3965-4138-a334-393066316130/13486770.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: КОТЛЕТЫ ИЗ ЩУКИ",
+  "sha256": "b757c2aba42963966bb370384b15bcd8b6940961c9267ed7c6db9bb8447eb4ed",
+  "bytes": 239050
+ },
+ "research/menu-photos/dishes/куриный-бульон.jpg": {
+  "url": "https://static.tildacdn.com/stor6336-3663-4339-b262-393832623366/65540030.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: КУРИНЫЙ БУЛЬОН",
+  "sha256": "92760fbefd9bbbf7447d7fd730da14ea97b9ad4434c52c0022d79cf8712efdb5",
+  "bytes": 224486
+ },
+ "research/menu-photos/dishes/мечта-пивовара.jpg": {
+  "url": "https://static.tildacdn.com/stor6434-6337-4161-b762-396437376337/8e4ecf20e8dd47f30ee1e8347c5be17f.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: МЕЧТА ПИВОВАРА",
+  "sha256": "9ce3f333b47571b8e943da491f1f622e019cd3c020f5e117da3df74853619f4a",
+  "bytes": 954985
+ },
+ "research/menu-photos/dishes/мини-колбаски-копчёные-в-перечном-соусе.jpg": {
+  "url": "https://static.tildacdn.com/stor3839-3666-4033-a432-396162353330/30440934.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: МИНИ-КОЛБАСКИ КОПЧЁНЫЕ В ПЕРЕЧНОМ СОУСЕ",
+  "sha256": "6889152bb8e2e8ab6d1e69c2ccd38e978e3a4862dd79e53bcdc429008ae67998",
+  "bytes": 182624
+ },
+ "research/menu-photos/dishes/мини-колбаски-по-кавказски.jpg": {
+  "url": "https://static.tildacdn.com/stor3133-6437-4361-b264-343263376265/59202620.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: МИНИ-КОЛБАСКИ ПО-КАВКАЗСКИ",
+  "sha256": "4b02e79d95c5d264be84a705200cca2cddc3843fdc862fa93f7cc5acfee38c19",
+  "bytes": 191166
+ },
+ "research/menu-photos/dishes/мини-чебуреки.jpg": {
+  "url": "https://static.tildacdn.com/stor3430-3734-4862-a530-323839326231/98547015.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: МИНИ-ЧЕБУРЕКИ",
+  "sha256": "5b4d1256e90149a00b17abd23641b828f9b9d790fcdcd97a4f9e2d2c6563bd7f",
+  "bytes": 200188
+ },
+ "research/menu-photos/dishes/мясо-по-французски.jpg": {
+  "url": "https://static.tildacdn.com/stor3630-3534-4234-b339-666233653539/4424f4d73901325ef4d92176524bb69a.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: МЯСО ПО-ФРАНЦУЗСКИ",
+  "sha256": "2466ccebfc900f35577c8501919c1fa239ffde7c99315f281e543401e7d62125",
+  "bytes": 579927
+ },
+ "research/menu-photos/dishes/наггетсы.jpg": {
+  "url": "https://static.tildacdn.com/stor6266-6536-4136-a638-336539346534/79540291.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: НАГГЕТСЫ",
+  "sha256": "106ab5694e6f2ca00599637b748a71015937db65ec95fadfbcf69d38e83293b2",
+  "bytes": 181204
+ },
+ "research/menu-photos/dishes/паста-мясная.jpg": {
+  "url": "https://static.tildacdn.com/stor3061-3564-4661-b833-353664666161/91683625.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ПАСТА МЯСНАЯ",
+  "sha256": "296b6eb4e9a1b1aa50b68fca5c06dbbd659fcbd795e148a250360df62962a711",
+  "bytes": 309061
+ },
+ "research/menu-photos/dishes/паста-с-цыплёнком-и-грибами.jpg": {
+  "url": "https://static.tildacdn.com/stor3532-6161-4333-b139-346464663339/55086804.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ПАСТА С ЦЫПЛЁНКОМ И ГРИБАМИ",
+  "sha256": "9915118f30834fc26a306569ac570585e748730d7dfd3b7ab22205db0b998a78",
+  "bytes": 305464
+ },
+ "research/menu-photos/dishes/паста-том-ям-с-креветками.jpg": {
+  "url": "https://static.tildacdn.com/stor6239-3734-4561-b330-363764333738/a95df8c7227b8edd6b6322c741fde082.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ПАСТА ТОМ-ЯМ С КРЕВЕТКАМИ",
+  "sha256": "ebb0349214498e7991cbc52947a7f8b97ef1a341733c4a63efe12e60a2724e71",
+  "bytes": 636258
+ },
+ "research/menu-photos/dishes/разминка-пивовара.jpg": {
+  "url": "https://static.tildacdn.com/stor3335-3239-4934-a439-663432353361/f48cc6c8e6dbca2f1ef6e0fdfa8ebf96.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: РАЗМИНКА ПИВОВАРА",
+  "sha256": "f916ed4e356f1742e619e2c4fe6259ab7bdb943a9c77fb75d8e849ab53cda190",
+  "bytes": 830374
+ },
+ "research/menu-photos/dishes/расколбас.jpg": {
+  "url": "https://static.tildacdn.com/stor3938-6331-4634-a238-613835386362/4780e287acd2f626fefb49eac5742de1.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: РАСКОЛБАС",
+  "sha256": "2dfcb9a97bb01ac4771697ba3fd66f93a10751f2b318cb5af053a4c666a8888c",
+  "bytes": 850885
+ },
+ "research/menu-photos/dishes/ростбиф-маринованный.jpg": {
+  "url": "https://static.tildacdn.com/stor3533-6436-4836-b035-646634346362/78670e071b44652d9c16e0fde89fca66.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: РОСТБИФ МАРИНОВАННЫЙ",
+  "sha256": "40c82fb36964e9a027fef16193600148684a427e026b99cbfe3b007dfd0bd15d",
+  "bytes": 578609
+ },
+ "research/menu-photos/dishes/рыбка-к-пиву-на-выбор-лосось-минтай-кальмар.jpg": {
+  "url": "https://static.tildacdn.com/stor6435-3230-4664-b161-646566323138/6625f349ab7977ce8a93672f26b0adc5.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: РЫБКА К ПИВУ НА ВЫБОР: ЛОСОСЬ / МИНТАЙ / КАЛЬМАР",
+  "sha256": "2ab9b4ac92f0e8fe6c924ae1ac39ef937bd9712c531c7e2aca1edd88a22d0caf",
+  "bytes": 429618
+ },
+ "research/menu-photos/dishes/рёбра-bbq.jpg": {
+  "url": "https://static.tildacdn.com/stor3866-3465-4539-a365-396134633733/92176540.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: РЁБРА BBQ",
+  "sha256": "dabacba6be813e00c2e6f1b08b7c0970f3277d3b13e092f992272ceefb0a44d0",
+  "bytes": 260765
+ },
+ "research/menu-photos/dishes/рёбра-вишнёвые.jpg": {
+  "url": "https://static.tildacdn.com/stor3133-6439-4331-b632-386238303330/bcb78f38f6bf523b94f54f4146f7a506.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: РЁБРА ВИШНЁВЫЕ",
+  "sha256": "d4ca4cf67b671642f66270017c5d45eb30aa5f70b6f9e006f92aafb4cedac1f3",
+  "bytes": 724702
+ },
+ "research/menu-photos/dishes/рёбра-медовые-перцы.jpg": {
+  "url": "https://static.tildacdn.com/stor3465-6433-4662-b632-303961623434/87315869.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: РЁБРА МЕДОВЫЕ ПЕРЦЫ",
+  "sha256": "018a35269d12e874f365a52311104f68ff919e46481fa0b526d46b5d5397f3b9",
+  "bytes": 239587
+ },
+ "research/menu-photos/dishes/рёбра-сыр-и-читос.jpg": {
+  "url": "https://static.tildacdn.com/stor3061-3264-4561-a332-666561316433/57e1ded2a95da7e94496bcbf07d27149.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: РЁБРА СЫР И ЧИТОС",
+  "sha256": "a77178674c251ee5526b731c1a87b77d5a2d36a48a933cd6288a4d2eeccd91e6",
+  "bytes": 779259
+ },
+ "research/menu-photos/dishes/с-ростбифом.jpg": {
+  "url": "https://static.tildacdn.com/stor3535-3739-4234-b532-333936613937/62862766.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: С РОСТБИФОМ",
+  "sha256": "085d91c534b3d82cadc1f055d2c40ac359a6d1172c54f748a920363ed9351ee2",
+  "bytes": 322024
+ },
+ "research/menu-photos/dishes/с-хрустящими-баклажанами.jpg": {
+  "url": "https://static.tildacdn.com/stor3231-3931-4665-a633-636435333234/40239792.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: С ХРУСТЯЩИМИ БАКЛАЖАНАМИ",
+  "sha256": "1af1fea9e1e7eec5420dbe8acb7dd3828a23f2f6a2060f51b2f64b0d3f0cbd68",
+  "bytes": 222559
+ },
+ "research/menu-photos/dishes/свиная-шея-копчёная-с-дымком.jpg": {
+  "url": "https://static.tildacdn.com/stor3737-6637-4732-b364-303034343738/1072a402db50cfc3d798ff14a23d586a.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СВИНАЯ ШЕЯ КОПЧЁНАЯ С ДЫМКОМ",
+  "sha256": "c83afe90dbdad17da16366baf7413595993187495de72c875c57cbe74f84b419",
+  "bytes": 781852
+ },
+ "research/menu-photos/dishes/селёдочка-к-водочке.jpg": {
+  "url": "https://static.tildacdn.com/stor3635-6534-4936-a539-663936343566/43019843.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СЕЛЁДОЧКА К ВОДОЧКЕ",
+  "sha256": "ac46803b177dcc343899be37a0680da2e046b1f796c3b2a04e3425d44922c6ab",
+  "bytes": 231604
+ },
+ "research/menu-photos/dishes/сет-фирменных-копчёностей.jpg": {
+  "url": "https://static.tildacdn.com/stor3131-3335-4332-a666-643866363236/55874750.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СЕТ ФИРМЕННЫХ КОПЧЁНОСТЕЙ",
+  "sha256": "0e421cc528a5af027d2c2d6ac4c6386d38a81ff66a5c23bc77d35f54a813263a",
+  "bytes": 242084
+ },
+ "research/menu-photos/dishes/сет-холодных-закусок.jpg": {
+  "url": "https://static.tildacdn.com/stor3764-6230-4131-b333-666435366631/34815576.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СЕТ ХОЛОДНЫХ ЗАКУСОК",
+  "sha256": "31af3eb08e596a3785b6d32dd9a337f061fb85394a8898ac9d1f117a03a3d717",
+  "bytes": 349065
+ },
+ "research/menu-photos/dishes/солянка-мясная.jpg": {
+  "url": "https://static.tildacdn.com/stor3938-3531-4464-b537-373030653031/97161295.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СОЛЯНКА МЯСНАЯ",
+  "sha256": "36b0d4c955ed988fd692245311ccfbe82c87426eb547f2bc0536e52bd4bb4f71",
+  "bytes": 190944
+ },
+ "research/menu-photos/dishes/стейк-денвер.jpg": {
+  "url": "https://static.tildacdn.com/stor3665-3932-4036-b332-326637366136/88740859.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СТЕЙК ДЕНВЕР",
+  "sha256": "76b2bfe55cdac5adcd44c43e9ff25d35012969d3ebfb6a2d5e433fd042921e11",
+  "bytes": 362086
+ },
+ "research/menu-photos/dishes/стейк-из-копчёной-шеи.jpg": {
+  "url": "https://static.tildacdn.com/stor3530-3364-4963-b765-326566666164/bef3ef376031572dcb0b3a1657267b8e.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СТЕЙК ИЗ КОПЧЁНОЙ ШЕИ",
+  "sha256": "ee261b10d67d31ee6a124fc977c26acd23d4082dbbd48d790fd280b052cb211a",
+  "bytes": 820659
+ },
+ "research/menu-photos/dishes/стейк-из-форели.jpg": {
+  "url": "https://static.tildacdn.com/stor3066-6638-4663-b235-363335633065/15ba5a7c52bf965a51e57a9637001df1.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СТЕЙК ИЗ ФОРЕЛИ",
+  "sha256": "54e447b79efada09d3b2e5f02f7b9bce206cda6197a285c664a31a289b419b36",
+  "bytes": 633350
+ },
+ "research/menu-photos/dishes/стейк-филе-миньон.jpg": {
+  "url": "https://static.tildacdn.com/stor3164-6539-4134-a230-353534613631/7d20b585946e5aa64b752f9e43453b71.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СТЕЙК ФИЛЕ-МИНЬОН",
+  "sha256": "abcb67c11cdac840c39f3fb370707d355b6a29764c666badc4ba7e20ea6fa40b",
+  "bytes": 704279
+ },
+ "research/menu-photos/dishes/суп-крем-грибной.jpg": {
+  "url": "https://static.tildacdn.com/stor3162-3265-4366-a165-633866383038/26309620.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СУП-КРЕМ ГРИБНОЙ",
+  "sha256": "d77daf17d460620147edfab31d2cf3eb26e1472077a82c81665efb3a9f06bc53",
+  "bytes": 223672
+ },
+ "research/menu-photos/dishes/суп-том-ям-с-креветками.jpg": {
+  "url": "https://static.tildacdn.com/stor6365-3039-4235-b763-653237323563/d6b1df242573fb33da5c282168b33cd9.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СУП ТОМ-ЯМ С КРЕВЕТКАМИ",
+  "sha256": "6ff46c04b492516787444374b9c64e685b14a57f673a2ea83ed83409d0275161",
+  "bytes": 607690
+ },
+ "research/menu-photos/dishes/сырные-кубики.jpg": {
+  "url": "https://static.tildacdn.com/stor6265-3434-4431-b130-383635336464/77210286.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СЫРНЫЕ КУБИКИ",
+  "sha256": "f08bcda7e86ddc02b780fefed50321f8eb7a3c5badda8e0c18dd1a6bca6fbeff",
+  "bytes": 228670
+ },
+ "research/menu-photos/dishes/сырные-шарики-с-халапеньо.jpg": {
+  "url": "https://static.tildacdn.com/stor3866-6439-4734-b931-343333663836/85459206.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СЫРНЫЕ ШАРИКИ С ХАЛАПЕНЬО",
+  "sha256": "2af2719f765bdf9034a8ec0b08143d8e6338ad54953892531aea730a794df742",
+  "bytes": 211314
+ },
+ "research/menu-photos/dishes/сыры-к-пиву.jpg": {
+  "url": "https://static.tildacdn.com/stor3166-3737-4662-b762-656539626162/22790187.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: СЫРЫ К ПИВУ",
+  "sha256": "c602a23b7741564535d73d8912fc4875085231ef06b3c50e3b86a6d54d8c82cd",
+  "bytes": 186177
+ },
+ "research/menu-photos/dishes/тартар-из-говядины.jpg": {
+  "url": "https://static.tildacdn.com/stor3635-6339-4635-b336-663031326133/44031363.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ТАРТАР ИЗ ГОВЯДИНЫ",
+  "sha256": "d23fdd63760e0668667e62c5a7fc73c23b5b42012a78e7f21c27c8daaa8a1559",
+  "bytes": 336400
+ },
+ "research/menu-photos/dishes/фирменный-бифштекс-gusi.jpg": {
+  "url": "https://static.tildacdn.com/stor6164-3638-4539-a438-346332626635/7ddc79698cbd4a2f6cc4c33c9f55e69b.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ФИРМЕННЫЙ БИФШТЕКС GUSI",
+  "sha256": "c9bb52737f3d583bac7a6ffd1adf43b902c35ce1d278078dd161df4dd768ad00",
+  "bytes": 699852
+ },
+ "research/menu-photos/dishes/фиш-чипс.jpg": {
+  "url": null,
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: фиш-чипс.jpg",
+  "sha256": "199ae0ae2fae068d094cc758c2b4422fd5ae7f17b8862d8464b525c0e70b2ce3",
+  "bytes": 185804
+ },
+ "research/menu-photos/dishes/хрустящие-баклажаны.jpg": {
+  "url": "https://static.tildacdn.com/stor6636-3439-4634-a437-336232643837/93844339.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ХРУСТЯЩИЕ БАКЛАЖАНЫ",
+  "sha256": "c6cd20e22ad8142b13810f88ee769a43bce09e524b0d0049162deeaab006c8a2",
+  "bytes": 242501
+ },
+ "research/menu-photos/dishes/хрустящие-кальмары.jpg": {
+  "url": "https://static.tildacdn.com/stor3661-6439-4336-b864-643532316437/43324766.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ХРУСТЯЩИЕ КАЛЬМАРЫ",
+  "sha256": "0088bd24146ef36c67cb4eb7364400b8dd119ab8b1d350f6f85aa8a37291edf2",
+  "bytes": 197820
+ },
+ "research/menu-photos/dishes/хрустящие-крылья.jpg": {
+  "url": "https://static.tildacdn.com/stor3436-3462-4164-a261-366432363431/0b3667dd0b52258855672e6c43c650c7.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ХРУСТЯЩИЕ КРЫЛЬЯ",
+  "sha256": "6a7c9f1dc6141c7eee87cd80682e9190fea01e71f16ac9e2b3aa7d78424c33a7",
+  "bytes": 641520
+ },
+ "research/menu-photos/dishes/цезарь-с-креветками.jpg": {
+  "url": "https://static.tildacdn.com/stor6536-3961-4236-a530-613835326531/94f24886df515ff25c5b0e83faf4ce2a.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ЦЕЗАРЬ С КРЕВЕТКАМИ",
+  "sha256": "4f31d2308a34362f1ea298ace3097a50465f2f9e6798dba0db253b0561b62125",
+  "bytes": 612634
+ },
+ "research/menu-photos/dishes/цезарь-с-цыплёнком.jpg": {
+  "url": "https://static.tildacdn.com/stor3161-3435-4564-b865-303633393333/73692515.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ЦЕЗАРЬ С ЦЫПЛЁНКОМ",
+  "sha256": "6ceb249c50dcdb5fc93f5c526038678ffdb29dfc3fc400215e551f2efac37821",
+  "bytes": 192035
+ },
+ "research/menu-photos/dishes/цыплёнок-big-boss.jpg": {
+  "url": "https://static.tildacdn.com/stor6461-3639-4833-a663-666262363834/63905a9985136344a64af3ad56ff8937.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ЦЫПЛЁНОК BIG BOSS",
+  "sha256": "9b861c119cfc051edde900401c56d999f72e96a877d9f005d5605925f28a68ef",
+  "bytes": 770243
+ },
+ "research/menu-photos/dishes/цыплёнок-с-булгуром.jpg": {
+  "url": "https://static.tildacdn.com/stor6565-6637-4534-a239-376539316432/52847833.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ЦЫПЛЁНОК С БУЛГУРОМ",
+  "sha256": "7e0b26b626baf49a212853d54f11df913cf1d45448cd09352644542d620ab1fb",
+  "bytes": 274553
+ },
+ "research/menu-photos/dishes/чечил-на-выбор-копчёный-сливочный.jpg": {
+  "url": "https://static.tildacdn.com/stor3734-3432-4933-a161-653738363563/a1e9ebf5b60bde214b77030110ebd05d.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ЧЕЧИЛ НА ВЫБОР: КОПЧЁНЫЙ / СЛИВОЧНЫЙ",
+  "sha256": "776463cfdfd97395ebeac3fff1b407f76c025b3c67ed4c4c17d82defd0c7e45f",
+  "bytes": 390585
+ },
+ "research/menu-photos/dishes/чиабатта-от-нашей-пекарни-с-копчёным-маслом.jpg": {
+  "url": "https://static.tildacdn.com/stor3461-3830-4938-a233-333864656138/bc451281a1172e16c87f0fae4ce45057.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ЧИАБАТТА ОТ НАШЕЙ ПЕКАРНИ С КОПЧЁНЫМ МАСЛОМ",
+  "sha256": "da7a458a4bc982e77c86e96f101869f3a253986df2dbe988a5d9c135bb40bb67",
+  "bytes": 726825
+ },
+ "research/menu-photos/dishes/чипсы-крафтовые.jpg": {
+  "url": "https://static.tildacdn.com/stor6235-6539-4564-b266-383364666536/4e16e2408936c368b908a0454e9a3077.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ЧИПСЫ КРАФТОВЫЕ",
+  "sha256": "f86c878b2d63b5dfd7a30f0c428b26e1253a2ff5b60173ca0ae8ca8758ffa4c0",
+  "bytes": 696783
+ },
+ "research/menu-photos/dishes/шашлык-из-свинины.jpg": {
+  "url": "https://static.tildacdn.com/stor6163-6137-4337-a461-313233636337/9d4ca84516d0a6bf7ebe5a1f0a973410.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ШАШЛЫК ИЗ СВИНИНЫ",
+  "sha256": "a0b40edf81c50f9bc12bfba79b413006065ff2c540a57dcfeff28f4d5b266c08",
+  "bytes": 625002
+ },
+ "research/menu-photos/dishes/шашлык-из-цыплёнка.jpg": {
+  "url": "https://static.tildacdn.com/stor6330-6430-4836-b830-613464643262/dc50d7e46ea521c82a7b4b237ebdb50f.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Блюдо: ШАШЛЫК ИЗ ЦЫПЛЁНКА",
+  "sha256": "89fbb92651cd8b9478eea2500f5ddbab667f67a068431c43e3caa17aa133b6a3",
+  "bytes": 720701
+ },
+ "research/menu-photos/glassware/beerboard-gus-pem-pivo-gusi.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/11622009/2a0000018fa5072c1e3df062d19924859ea8/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Сет и красная фигурка гуся",
+  "sha256": "53b69587417cbd11ee81d74b1e9888283703399db83417a6113038271441fe03",
+  "bytes": 135169
+ },
+ "research/menu-photos/glassware/bokal-gusi-oficiant.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/11471993/2a0000018fa5078b04eb4fba09269c2cb078/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Официант в форме в зале (точка сети не подписана)",
+  "sha256": "17b387a3924bad368c2f1f97477c23cf309bb3ef240864e3415726c130331909",
+  "bytes": 116233
+ },
+ "research/menu-photos/glassware/borsch-hrenovuha.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Борщ с хреновухой",
+  "sha256": "6f9813a092500bd6e3912394f1dd9cfc6baf5a529ac90ecd58dfa8e3b83a34b6",
+  "bytes": 172280
+ },
+ "research/menu-photos/glassware/brecel.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Брецель",
+  "sha256": "6e1ea74611eecf11dbcfa62e9aeba27c44084156b6fb5d3fbc310df47f66620e",
+  "bytes": 147696
+ },
+ "research/menu-photos/glassware/butylki-gusi-starye.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Бутылки GUSI, старые",
+  "sha256": "4f0db1b13a5fb51290f8a7e0e58930c4ee487fab0399f2d6d14e90d7b5b4c1a2",
+  "bytes": 234394
+ },
+ "research/menu-photos/glassware/doska-nastoek-8.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Доска с настойками, 8 рюмок",
+  "sha256": "6fcbfefffc1fdb8146a93e552486af37cb933270394685645fdbb94878eab2a3",
+  "bytes": 244732
+ },
+ "research/menu-photos/glassware/doska-nastoek-gusi-v-akademe.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/12813249/2a0000018fa507318346e3ca006e2f7ce29e/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Доска с настойками, выжжено «GUSI в Академе»",
+  "sha256": "04e26d80f302c6a8ee3551a4915c389032d1da00d7f026e36f9f56892792c732",
+  "bytes": 248453
+ },
+ "research/menu-photos/glassware/doska-pivnaya-degustaciya-5.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Доска на 5 дегустационных бокалов",
+  "sha256": "ca3a178cd7aeb48e9c185ea2cab4656e69c05565be9f257c7cdfb5acf0ff8349",
+  "bytes": 83400
+ },
+ "research/menu-photos/glassware/holodilnik-banki.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/18140291/2a0000019cb3df96a0888081621032445dff/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Холодильник с банками GUSI",
+  "sha256": "7d4a4ff00c41355be68a3d9581063c9396d019055e8a739747b33c447908782a",
+  "bytes": 359378
+ },
+ "research/menu-photos/glassware/kokteili.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Коктейли",
+  "sha256": "a8cb779ef17c4752d79db873e8e820406efbd722922f88edf4cdfce7acabd8e3",
+  "bytes": 287226
+ },
+ "research/menu-photos/glassware/krasnyi-gus-pem-pivo-gusi-stoika.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Красный гусь «Пьём пиво Гуси» на стойке",
+  "sha256": "748aa6bbd0bc2cb7e646061e0a4f51d2b202e2cf5740b32fca7089c9235534c5",
+  "bytes": 889389
+ },
+ "research/menu-photos/glassware/kruzhka-granenaya-0.5.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/5102477/2a0000018fa507320c6aed62f0606ea9eeca/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Гранёная кружка на тёртом столе",
+  "sha256": "1a8bfdc475efe84e85f7bffe5f0e07ecf261be9eb028dbe6943022e366683ae2",
+  "bytes": 201317
+ },
+ "research/menu-photos/glassware/kruzhka-gusi-krany.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/13052575/2a0000018fa5072dc6fa531453c82c1513bd/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Налив в кружку с логотипом",
+  "sha256": "e9d6155dc25b3e5a2cb34d27fe10b06eabe9706a3abb8a3fef35a6e55a574078",
+  "bytes": 90422
+ },
+ "research/menu-photos/glassware/kruzhka-gusi-svetloe.jpg": {
+  "url": "https://avatars.mds.yandex.net/get-altay/13078542/2a0000018fa507312bb96381e397292c41ec/XXXL",
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Кружка с надписью GUSI",
+  "sha256": "d743ffdafc4c9dfd98f52f664fb496e7ac54fa3e671993b37ace9054a036de8f",
+  "bytes": 138067
+ },
+ "research/menu-photos/glassware/limonady-yagodka.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Лимонады",
+  "sha256": "2a50b65c190cbcf8ec0eea3001c25558145941fec1cfdedc01c03ac83446e6b5",
+  "bytes": 505686
+ },
+ "research/menu-photos/glassware/nastoika-butylka-rox.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Настойка, бутылка и рокс",
+  "sha256": "36b2eb244def1b496900909e3fdd48fb9ba087713eeb68477a7d525313d03c66",
+  "bytes": 207693
+ },
+ "research/menu-photos/glassware/teku-butylka-wild-beach.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Бокал теку и бутылка",
+  "sha256": "10cafc42c1ec28e902fd8121d15baa6bdc39d205e7c381080295c8b271a49fad",
+  "bytes": 82914
+ },
+ "research/menu-photos/glassware/untappd-clear-sky-2026-10-19.jpg": {
+  "url": null,
+  "page": null,
+  "note": "Фото из отметки Untappd, 2026-10-19, сорт или место: Clear Sky. Искать в отметках на странице сорта",
+  "sha256": "387c1060529a8bcbe7d1326c67e2908ad437b27950912fa3b4ecad7cc69714ae",
+  "bytes": 35687
+ },
+ "research/menu-photos/glassware/untappd-clear-sky-taster-2026-09-12.jpg": {
+  "url": null,
+  "page": null,
+  "note": "Фото из отметки Untappd, 2026-09-12, сорт или место: Clear Sky. Искать в отметках на странице сорта",
+  "sha256": "37b1dfc8cfbff32305403a0ba2e4f33c57ffad727d54eecaf142edf91f271a5a",
+  "bytes": 42583
+ },
+ "research/menu-photos/glassware/untappd-gusi-v-gorode-bokal-2026-09-09.jpg": {
+  "url": null,
+  "page": null,
+  "note": "Фото из отметки Untappd, 2026-09-09, сорт или место: бокал, GUSI в Городе. Искать в отметках на странице сорта",
+  "sha256": "eff373614a8840c508918dfce22569cd87ead155698804a14c05599e4686761d",
+  "bytes": 38861
+ },
+ "research/menu-photos/glassware/untappd-main-road-2026-12-01.jpg": {
+  "url": null,
+  "page": null,
+  "note": "Фото из отметки Untappd, 2026-12-01, сорт или место: Main Road. Искать в отметках на странице сорта",
+  "sha256": "30ccc8729945f4d99c91f35bd899df02cf87c390bd79c7f56d9c1fe8b8e3a422",
+  "bytes": 40576
+ },
+ "research/menu-photos/glassware/untappd-main-road-kruzhka-2026-10-31.jpg": {
+  "url": null,
+  "page": null,
+  "note": "Фото из отметки Untappd, 2026-10-31, сорт или место: Main Road. Искать в отметках на странице сорта",
+  "sha256": "683be576e06ba795b51b123b7139184dee61a0c9dbae0686695def2020193822",
+  "bytes": 54420
+ },
+ "research/menu-photos/glassware/untappd-rolling-taster-2026-09-12.jpg": {
+  "url": null,
+  "page": null,
+  "note": "Фото из отметки Untappd, 2026-09-12, сорт или место: Rolling Waves. Искать в отметках на странице сорта",
+  "sha256": "62bfc9f4674df4b0effa35f3da94ceaa672b7c81c1317e40400d1014b623735f",
+  "bytes": 39705
+ },
+ "research/menu-photos/glassware/untappd-stone-bridge-kruzhka-2026-12-02.jpg": {
+  "url": null,
+  "page": null,
+  "note": "Фото из отметки Untappd, 2026-12-02, сорт или место: Stone Bridge. Искать в отметках на странице сорта",
+  "sha256": "48f8588af2f28de9372dfe9c91ad7fe924d487c26840bf71ac74fcae36697bcf",
+  "bytes": 56836
+ },
+ "research/menu-photos/glassware/untappd-zentrale-kruzhka-2026-10-19.jpg": {
+  "url": null,
+  "page": null,
+  "note": "Фото из отметки Untappd, 2026-10-19, сорт или место: Zentrale Straße. Искать в отметках на странице сорта",
+  "sha256": "fc7f9c0c8fe3e526c52aee5c585bfb6de2fdae4b9faf2e2bcfaa6ed916a23748",
+  "bytes": 51158
+ },
+ "research/menu-photos/glassware/untappd-zentrale-taster-2026-09-12.jpg": {
+  "url": null,
+  "page": null,
+  "note": "Фото из отметки Untappd, 2026-09-12, сорт или место: Zentrale Straße. Искать в отметках на странице сорта",
+  "sha256": "6b9ef34547912202e4b4aefb472d256af34024ebe0d684b706e6890d7ac9d72f",
+  "bytes": 52788
+ },
+ "research/menu-photos/glassware/zhpa-gusya.jpg": {
+  "url": null,
+  "page": "https://yandex.ru/maps/org/gusi_v_akademe/1380367319/gallery/",
+  "note": "Десерт «Ж*па гуся»",
+  "sha256": "27de4bde7690b981d5d8ec47b317a920b6a3443f0e4851ac056f7b22a17365c3",
+  "bytes": 116692
+ },
+ "research/menu-photos/gusi-menu-2025.jpg": {
+  "url": "https://static.tildacdn.com/tild6361-3638-4730-a133-616231323832/_GUSI__2025_-____1.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Лист меню",
+  "sha256": "15dcb698df89681b24780e5eb8d749b6c87599480e4aafe15c47d92d5cdd4aed",
+  "bytes": 395408
+ },
+ "research/menu-photos/kitchen-menu-2026-10-p1.png": {
+  "url": "https://static.tildacdn.com/tila3831-3139-4266-b536-323863613035/_____102026__100.png",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Лист меню",
+  "sha256": "7557d872afc5fef552d32ebd4d2f9a48629c7dde0d03345dcba8bf79bbf3cb54",
+  "bytes": 420712
+ },
+ "research/menu-photos/kitchen-menu-2026-10-p2.png": {
+  "url": "https://static.tildacdn.com/tila6436-3139-4361-a538-396635306530/_____102026_2.png",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Лист меню",
+  "sha256": "43c73e170b86e3efd0df0932238e53f93387ba25c75d892162a76ccf51935e9a",
+  "bytes": 389074
+ },
+ "research/menu-photos/labels/beerathlon.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/t4b9050xjpofg50eeol9mc8v.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: BEERATHLON",
+  "sha256": "566c726966016b150d244bf80382dc0c8ed43003a5d3457dd88bf20cd3b39473",
+  "bytes": 8172
+ },
+ "research/menu-photos/labels/beerswim.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/i4ddo2gtd7nl0roqztb0obu4.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: BEERSWIM",
+  "sha256": "34df13f36959f93aca8f15861aaac31d90c1d96f936ff6b3cc0358a162c7f82a",
+  "bytes": 11750
+ },
+ "research/menu-photos/labels/big-rock.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/ucfmbnl1159mdpebi9ck7vgh.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: BIG ROCK",
+  "sha256": "108722c693ec6296c74a51f3cbada977388130d66f64dcc6b95e19245bb6f11d",
+  "bytes": 58884
+ },
+ "research/menu-photos/labels/black-island.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/vwwf99zf39tnclvhj9qe8ieh.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: BLACK ISLAND",
+  "sha256": "20a7388e73e785a079f4eac51a3d903d453b64e1d3579d81a9ed229b6bbd5a6e",
+  "bytes": 12850
+ },
+ "research/menu-photos/labels/bloody-juanita.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/wj1j2yj4t1b1hnlee4mtd4ij.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: BLOODY JUANITA",
+  "sha256": "be4257fb9556f01c2e0ff50268fc2005d88e3c1efee03a151d803e1a030ac0ca",
+  "bytes": 40092
+ },
+ "research/menu-photos/labels/cherry-lady.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/x9l6r771qdl6c22f0mdgwa9t.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: CHERRY LADY",
+  "sha256": "7c8570faeb59d2abe950358d68b11ae4e50a012179bcf4ce04cdfd87f9665760",
+  "bytes": 28096
+ },
+ "research/menu-photos/labels/clear-sky.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/ukmior79oni2gfpiq4g1195q.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: CLEAR SKY",
+  "sha256": "19a21bf11238544e1992e48372e528b3ebb0daa0d09a6b927cc37afb2ef6a027",
+  "bytes": 54288
+ },
+ "research/menu-photos/labels/code-pils.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/c3tvjrzuu8c9qwtg88qnf5pp.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: CODE PILS",
+  "sha256": "0953ddef232835cfffd10ab33a9cb79752ede96c9fa529b546256e8e65c30152",
+  "bytes": 13314
+ },
+ "research/menu-photos/labels/flip-flop-56-banana-orange-pomegranate-white-peach.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/vohj9px1uvk44s38q5h4ren7.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: FLIP FLOP 56 | banana • orange • pomegranate • white peach",
+  "sha256": "25f87f366bf9e78389fe9c2e6bcbd36b8ad624520119c428e58b1ba6f714c5dd",
+  "bytes": 7254
+ },
+ "research/menu-photos/labels/flip-flop-57-banana-black-currant-passion-fruit-ra.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/a61zg7u4c3ykxjt4pjyb6ubu.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: FLIP FLOP 57 | banana • black currant • passion fruit • raspberry",
+  "sha256": "35c28fe6e650cd143f17843b6d3c580b020b1cae9914e2bb7fe498ff6550cfc1",
+  "bytes": 38920
+ },
+ "research/menu-photos/labels/flip-flop-58-mango-pink-guava-wild-strawberry.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/b8woinqo7qo83fhirwl1gfnv.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: FLIP FLOP 58 | mango • pink guava • wild strawberry",
+  "sha256": "c3338ab0e90b678ffafc08e4684cd1dc05331326e216b750b36bbfbfdafc1e4e",
+  "bytes": 199328
+ },
+ "research/menu-photos/labels/green-goose.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/dbozkqhxt3bys1napye2edra.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: GREEN GOOSE",
+  "sha256": "e1fc56d221fabf7c8ca851b38713b00246b82e5abfe485aa19638370d5c5c37c",
+  "bytes": 3716
+ },
+ "research/menu-photos/labels/hazy-hill-7-amarillo-lupomax-citra-cryo-mosaic-cry.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/h04sbfn625gykscj2mn5n6r4.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: HAZY HILL 7 | amarillo lupomax • citra cryo • mosaic cryo • nectaron • riwaka",
+  "sha256": "85d193c4682b5949f9e53dfa0a6a300f63a5902b93150dce5fccd7f9937196d5",
+  "bytes": 8186
+ },
+ "research/menu-photos/labels/high-land-9-krush-simcoe.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/sqj96t0s2fxz09tqbdkjt0wv.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: HIGH LAND 9 | krush • simcoe",
+  "sha256": "8215cdb19940348f9bbfb3b758c0bfef3a7a71aa67d684ed9c2b46ec6064e13e",
+  "bytes": 12096
+ },
+ "research/menu-photos/labels/hoola-hoop-23-lime-mint-pineapple.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/rc5kltsjy8ta32fpduukdaha.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: HOOLA HOOP 23 | lime • mint • pineapple",
+  "sha256": "a777bbbe9c7553a41b3b9863cae314429162238cd2d2d5ae9257f71dc1c4fc3b",
+  "bytes": 31124
+ },
+ "research/menu-photos/labels/hoola-hoop-24-blackberry-blueberry-calamansi.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/m8kqdega9hrw1gpc1b1eyin8.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: HOOLA HOOP 24 | blackberry • blueberry • calamansi",
+  "sha256": "8181f9e07d838aa81a33e5ef8d0948232e084f5893474ceab860328525f6a4b7",
+  "bytes": 37544
+ },
+ "research/menu-photos/labels/hoola-hoop-25-strawberry-lime.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/x70btt9ihe03acfbzytyp6hs.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: HOOLA HOOP 25 | strawberry • lime",
+  "sha256": "9a78c04a7d5ca4aada425ccf0bd3927eda66519f6de6cc8bd3e73b0a0b3e0e10",
+  "bytes": 38618
+ },
+ "research/menu-photos/labels/hoppy-sky.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/fz3jjod0o4tejh2xr4jrovn3.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: HOPPY SKY",
+  "sha256": "20833868bd6d1209d33581900e4abf35425a49237ef90b177cb307498de89f75",
+  "bytes": 6656
+ },
+ "research/menu-photos/labels/ice-cream-6-banana-melon-watermelon.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/w1ze7igowrn5wt080uhk9433.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: ICE CREAM 6 | banana • melon • watermelon",
+  "sha256": "afd47f1b49ce3d48f2fdaf40b91e6ecae6d3f14bdacbc3ec1debf9b5d8a5df4b",
+  "bytes": 50774
+ },
+ "research/menu-photos/labels/kapa-haka.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/t5rq2mb9qzja7mwvtimm6801.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: KAPA HAKA",
+  "sha256": "32ea6d5acce03de1e05ebea5cde36197ea46ba54a2f55af4c49f473976efc442",
+  "bytes": 39272
+ },
+ "research/menu-photos/labels/kayaking-canoeing.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/w64tw89mpw4xsaeszadr8i88.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: KAYAKING & CANOEING",
+  "sha256": "f0978faaf8758fb92c547fe2a48f4ece0b4aeda5c2793f6fcaf3b81696b89bea",
+  "bytes": 5056
+ },
+ "research/menu-photos/labels/magic-night-2027.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/l5sii9q525iqhrkwglotilkb.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: MAGIC NIGHT 2027",
+  "sha256": "662173c6f2331d49a0dd4e8c8d38592706edfc829e06a8c79f31578ec329b3ca",
+  "bytes": 58144
+ },
+ "research/menu-photos/labels/main-road.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/gqd4f07ptfpbrrowvwygsb36.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: MAIN ROAD",
+  "sha256": "d4fbf6b850a267eab91e6d42fd6581a3b77b482e1125f29a35b7b0d61e72b622",
+  "bytes": 40020
+ },
+ "research/menu-photos/labels/me-goosta-4.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/qvnhp3h0grx13yzrb1tz86ok.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: ME GOOSTA 4",
+  "sha256": "1a58f8234380274777706f6195fc19604dad213de579fd72de4aba17b5920f3a",
+  "bytes": 39244
+ },
+ "research/menu-photos/labels/rolling-waves.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/ahxu86vtcufb8xkaxx3q4160.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: ROLLING WAVES",
+  "sha256": "134e43532432f97fd422ab2247e7fdeed8067dca5dbe68efd9adcae21ef59ae6",
+  "bytes": 59494
+ },
+ "research/menu-photos/labels/salt-lake-3-cactus-mint.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/nboqootnj2wvwd9gt52gxyjm.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: SALT LAKE 3 | cactus • mint",
+  "sha256": "d490beb7bb2d9361ccf49f006a7b2819af1f23afd5f9f2ec2e0ea3773d102bf7",
+  "bytes": 28302
+ },
+ "research/menu-photos/labels/salt-lime.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/dmru6sq9g2nqw5j202g9k4q3.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: SALT & LIME",
+  "sha256": "2af41ed77246a60f0e1f52f6385e84a2886080c216495476ce1101a4bb85bb47",
+  "bytes": 4406
+ },
+ "research/menu-photos/labels/sangre-del-toro.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/g9blwr739a2bhekayrbwa6vt.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: Sangre Del Toro",
+  "sha256": "07311bb2c2fa1967cca75768dea8d4bab803b8e28db6f7f6796e3cca4a67280a",
+  "bytes": 32206
+ },
+ "research/menu-photos/labels/seven-days-25-citra-cryo-motueka-nectaron.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/anni4y0qzx4y3joufip6wmxl.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: SEVEN DAYS 25 | citra cryo • motueka • nectaron",
+  "sha256": "d44411335a024cd2e4ecfbf96cc6062705d7f83325d1d7e075f6647827b9b054",
+  "bytes": 26330
+ },
+ "research/menu-photos/labels/seven-days-26-galaxy-mosaic-nectaron-cryo.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/r8dmwmv4wvlonqygtch8uisf.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: SEVEN DAYS 26 | galaxy • mosaic • nectaron cryo",
+  "sha256": "cf67e7ea5e79f3b14812355d0f956db61cac7cffa6b583787129da592ba7627a",
+  "bytes": 28812
+ },
+ "research/menu-photos/labels/stella-artois-0-0.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/dxirlrjkcnro4489fsczum56.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: Stella Artois 0.0%",
+  "sha256": "a8d8a04398acbba4b3da1e7bf22c92579a3d64786827b71d414444a51d9b6025",
+  "bytes": 12642
+ },
+ "research/menu-photos/labels/stone-bridge.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/vw66tnsi6xggtw6wbekn1z57.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: STONE BRIDGE",
+  "sha256": "30c2c78ded48e2597d04c1b3ae178eeb49527a9878345f698d0b21534f045c84",
+  "bytes": 7064
+ },
+ "research/menu-photos/labels/tau-ma-ta-wha-ka-tan-gi-han-ga-ko-au-au-ota-ma-tea.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/hhxzezgihmfamm1dwn9acbx5.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: Tau­ma­ta­wha­ka­tan­gi­han­ga­ko­au­au­ota­ma­tea­tu­ri­pu­ka­ka­pi­ki­ma­un­ga­ho­ro­nu­ku­po­ka­iwhe­nu­aki­ta­na­ta­hu 5",
+  "sha256": "00e3f161cfb1e0567464118434ff08220a74a7634130d57526cd143171b67ab3",
+  "bytes": 7828
+ },
+ "research/menu-photos/labels/tititea.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/xvraq6supcrpvb9w8ma9eepa.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: TITITEA",
+  "sha256": "dbf8ca18cf889e3c749c03bd2bdbc646a7c16250153a7a8240fd2aee7b14e1de",
+  "bytes": 7436
+ },
+ "research/menu-photos/labels/west-sib-pils-2.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/p6ll76dunjzfbbojbq067jl2.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: WEST SIB PILS 2",
+  "sha256": "8fa4668ee57fc256e31e4a0aa353d1ab0c8964a0fe30a2e3ab96ca6947c47855",
+  "bytes": 42236
+ },
+ "research/menu-photos/labels/white-sky-2.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/ygm4at6vqjy6ceorph2ah5j1.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: WHITE SKY 2",
+  "sha256": "3ad2da447d0401b6780268577f5ffc74d2b5b3414011871d8389ffc3b48f08c3",
+  "bytes": 6006
+ },
+ "research/menu-photos/labels/zentrale-stra-e.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/g38yunqx3p8omfxzjoatu0io.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: ZENTRALE STRAẞE",
+  "sha256": "6362254a4993083f9afb685c991a5db0bf48878e3b9d7356b0dca7ce3aac0c12",
+  "bytes": 31846
+ },
+ "research/menu-photos/labels/zentraler-platz.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/d06agscu7r2eqzmx5lqnfuoq.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: ZENTRALER PLATZ",
+  "sha256": "edf6e3ebfcc0f9ba474a8a44e3c52e761b33c6f74b776ac9a1afec18b843c17b",
+  "bytes": 5794
+ },
+ "research/menu-photos/labels/zero-hoop.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/vywk3gicpzpifxhewrxdcl2p.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: ZERO HOOP",
+  "sha256": "e6af6b27ae58666aab3aa7fce255a88fe519a36112847ee003501a02352fb0fa",
+  "bytes": 34690
+ },
+ "research/menu-photos/labels/иней.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/w0m4iww9gv4jfh8w41rb1edv.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: ИНЕЙ",
+  "sha256": "5865cd703d86186c0b5127d211ddd074a4a05471bb8703fac2f79958381c4d15",
+  "bytes": 42794
+ },
+ "research/menu-photos/labels/помидор.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/ya0ka6vo9lemxv0e1ep6jo0v.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: ПОМИДОР",
+  "sha256": "d40b161e0afe1972b7be99261f2a164d3e084ac040df482786a1ea1167524b2d",
+  "bytes": 39634
+ },
+ "research/menu-photos/labels/рви-меха.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/zkeq8x2h1dye3kdzqpdmc0mx.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: РВИ МЕХА",
+  "sha256": "ca02f7a561ab93cf763739efe3c17ce8e00ec574c3baae5c9560c0e1071b1b83",
+  "bytes": 8222
+ },
+ "research/menu-photos/labels/сидр-1-сухой.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/b71nuyssewxwbn0oca2s0a5d.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: Сидр #1 Сухой",
+  "sha256": "929ecc0f378f9d1ad3086827c3bd95e9490d699011e4ddb385e20d4c4e0310f3",
+  "bytes": 25682
+ },
+ "research/menu-photos/labels/сидр-2-полусухой.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/dh72n234n380an8cqmuw03zd.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: Сидр #2 Полусухой",
+  "sha256": "c0dfd264d73be4ef73accdea65fccd6b401b7498a89cd4d97d15cb16b5e50bb6",
+  "bytes": 27622
+ },
+ "research/menu-photos/labels/сидр-3-полусладкий.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/j7h3tkpbfl2dc8e422srmlq3.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: Сидр #3 Полусладкий",
+  "sha256": "19b1f5e4a074a042881b3fea75f7e1cd0005ef52537e21b5e40b1356f432ffaa",
+  "bytes": 26744
+ },
+ "research/menu-photos/labels/я-из-сибири.webp": {
+  "url": "https://assets.2beer4.me/beer/hd/cdjomhqllwb55v9tel1qbu83.webp",
+  "page": "https://2beer4.me/venues/clf710itk04opmbm0yifgug5w",
+  "note": "Этикетка: Я из Сибири",
+  "sha256": "1be6c180434e3599d2d751713185ec109d8b3823f41fbe6a2d838d99b32bc279",
+  "bytes": 7734
+ },
+ "research/menu-photos/menu-2026-11.jpg": {
+  "url": "https://static.tildacdn.com/tila3962-3861-4535-b632-396531656631/___11-2026__.jpg",
+  "page": "https://menu.gusi.rest/gusi-v-academe",
+  "note": "Лист меню",
+  "sha256": "cfa0261e8fb3ad098c4c63775e1b1e4facf7c2e1f8722b888bd6d16d0c3e6763",
+  "bytes": 445718
+ }
+}

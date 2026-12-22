@@ -1,0 +1,39 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>GUSI: вид из окон</title>
+<style>html,body{margin:0;height:100%;background:#0b0a0c;overflow:hidden;font:14px/1.4 system-ui;color:#f3e6cf}canvas{display:block}
+#ui{position:fixed;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px;max-width:94vw}#ui button{font:inherit;color:inherit;background:#2b211acc;border:1px solid #7a5a35;border-radius:6px;padding:6px 10px;cursor:pointer}#ui button:hover{background:#5a3e22}
+#info{position:fixed;right:12px;top:10px;text-align:right;text-shadow:0 1px 3px #000;font-variant-numeric:tabular-nums}</style>
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js"}}</script>
+<div id="info"></div><div id="ui"></div>
+<script type="module">
+import * as THREE from 'three';
+import { createExterior, WINDOW_VIEW as W, LAYOUT as L } from './exterior.js';
+const q = new URLSearchParams(location.search);
+const R = new THREE.WebGLRenderer({ antialias: true }); R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.15; R.setPixelRatio(Math.min(devicePixelRatio, 2)); document.body.prepend(R.domElement);
+const S = new THREE.Scene(); S.background = new THREE.Color('#0b0a0c');
+const C = new THREE.PerspectiveCamera(62, 1, 0.05, 340);
+const t0 = performance.now(), ext = createExterior({ quality: q.get('q') || 'high' }); S.add(ext.group); const built = performance.now() - t0;
+// условный зал: стена с проёмами, рамы, пол, потолок, диван
+const M = (c) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.8 }), wallM = M('#3a3836'), frame = M('#6d5a40');
+const box = (w, h, d, x, y, z, m) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); S.add(b); };
+const H = 4.2, open = [[...L.streetDoor, 0, 2.3], ...L.windows.map((w) => [...w, L.sill, L.head]), [...L.verandaDoor, 0, L.head]].sort((a, b) => a[0] - b[0]);
+let x = 0; for (const [a, b, lo, hi] of open) { if (a > x + 0.01) box(a - x, H, 0.3, (a + x) / 2, H / 2, 0.02, wallM); if (lo) box(b - a, lo, 0.3, (a + b) / 2, lo / 2, 0.02, wallM); box(b - a, H - hi, 0.3, (a + b) / 2, (H + hi) / 2, 0.02, wallM); x = b; } box(23.4 - x, H, 0.3, (23.4 + x) / 2, H / 2, 0.02, wallM);
+const mull = (x, lo, hi) => box(0.08, hi - lo, 0.1, x, (lo + hi) / 2, 0, frame);
+for (const [a, b] of L.windows) { const n = Math.max(1, Math.round((b - a) / 2.2)); for (let i = 0; i <= n; i++) mull(a + (b - a) * i / n, L.sill, L.head); for (const y of [L.sill, 1.35, L.head]) box(b - a, 0.07, 0.1, (a + b) / 2, y, 0, frame); }
+for (const [[a, b], h] of [[L.streetDoor, 2.3], [L.verandaDoor, 2.3]]) { for (const x of [a, (a + b) / 2, b]) mull(x, 0, h); box(b - a, 0.09, 0.1, (a + b) / 2, h, 0, frame); }
+box(23.4, 0.1, 13, 11.7, -0.05, 6.5, M('#4a3426')); box(23.4, 0.1, 13, 11.7, H + 0.05, 6.5, M('#4a5240')); box(0.2, H, 13, -0.1, H / 2, 6.5, wallM); box(0.2, H, 13, 23.5, H / 2, 6.5, wallM); box(23.4, H, 0.2, 11.7, H / 2, 13.1, wallM);
+box(6, 0.45, 0.6, 12.6, 0.23, 0.6, M('#6e1f1c')); box(6, 0.5, 0.14, 12.6, 0.62, 0.3, M('#6e1f1c')); for (let i = 0; i < 4; i++) box(0.85, 0.05, 0.75, 10.4 + i * 1.5, 0.75, 1.4, M('#a9793f'));
+S.add(new THREE.HemisphereLight('#ffd9a8', '#3a2414', 0.55)); for (const [a, z] of [[6, 4], [13, 4], [20, 4], [12, 9]]) { const l = new THREE.PointLight('#ffb468', 9, 12, 1.8); l.position.set(a, 2.9, z); S.add(l); }
+const VIEWS = { 'Красивый ракурс': [...W.position, ...W.target, W.fov], 'Стол 27': [13.6, 1.25, 8.7, 11, 1.7, -6], 'Окно, диваны 20–24': [11.5, 1.35, 2.6, 10.2, 1.85, -8], 'На башню (влево)': [15, 1.4, 4, 3, 2.4, -12], 'На веранду': [17.5, 1.6, 4.6, 20.8, 2, -5], 'Простенок с гусями': [10.5, 1.5, 3.6, 17, 2.2, -8], 'Входная дверь': [3.3, 1.6, 2.6, 4, 1.5, -8], 'Вплотную к стеклу': [9.2, 1.6, 0.35, 11.5, 1.5, -10] };
+let yaw = 0, pitch = 0; function look(n) { const v = VIEWS[n]; C.fov = v[6] || 62; C.updateProjectionMatrix(); C.position.set(v[0], v[1], v[2]); const d = new THREE.Vector3(v[3] - v[0], v[4] - v[1], v[5] - v[2]).normalize(); yaw = Math.atan2(-d.x, -d.z); pitch = Math.asin(d.y); }
+for (const n in VIEWS) { const b = document.createElement('button'); b.textContent = n; b.onclick = () => look(n); ui.append(b); } look(Object.keys(VIEWS)[+(q.get('view') || 0)]);
+if (q.get('ui') === '0') ui.style.display = info.style.display = 'none';
+let drag = 0; R.domElement.onpointerdown = (e) => { drag = 1; R.domElement.setPointerCapture(e.pointerId); }; R.domElement.onpointerup = () => drag = 0; R.domElement.onpointermove = (e) => { if (drag) { yaw += e.movementX * 0.003; pitch = Math.max(-1.2, Math.min(1.2, pitch + e.movementY * 0.003)); } };
+const K = {}; onkeydown = (e) => K[e.code] = 1; onkeyup = (e) => K[e.code] = 0;
+const fit = () => { R.setSize(innerWidth, innerHeight); C.aspect = innerWidth / innerHeight; C.updateProjectionMatrix(); }; onresize = fit; fit();
+let last = performance.now(), fr = 0, acc = 0; const T0 = +(q.get('t') || 0);
+function frame1(now) { const dt = Math.min(0.1, (now - last) / 1000); fr++; acc += now - last; last = now;
+  const f = (K.KeyW || 0) - (K.KeyS || 0), s = (K.KeyD || 0) - (K.KeyA || 0); C.position.x = Math.max(0.4, Math.min(23, C.position.x + (-Math.sin(yaw) * f + Math.cos(yaw) * s) * dt * 2.5)); C.position.z = Math.max(0.35, Math.min(12.6, C.position.z + (-Math.cos(yaw) * f - Math.sin(yaw) * s) * dt * 2.5));
+  C.rotation.set(pitch, yaw, 0, 'YXZ'); ext.update(T0 + now / 1000); R.render(S, C);
+  if (acc > 500) { info.textContent = `${Math.round(fr * 1000 / acc)} к/с · вызовов ${R.info.render.calls} · треугольников ${(R.info.render.triangles / 1000) | 0} тыс. · сборка ${built | 0} мс`; fr = acc = 0; } requestAnimationFrame(frame1); }
+requestAnimationFrame(frame1); window.__demo = { R, S, C, ext, look, VIEWS };
+</script></html>

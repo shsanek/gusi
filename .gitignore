@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+__pycache__/
+# картинки-образцы чужие, в репозиторий не кладём
+research/bar-photos/
+research/menu-photos/
+exterior/refs/
+exterior/shots/
